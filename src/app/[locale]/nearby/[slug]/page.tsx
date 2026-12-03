@@ -9,11 +9,8 @@ import { breadcrumbSchema, SITE_ORIGIN } from '@/lib/seo';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return places.map(({ slug }) => ({ slug }));
-}
+// Resolve catalog entries at request time in the Cloudflare Next.js adapter.
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
