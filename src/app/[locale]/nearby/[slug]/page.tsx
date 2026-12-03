@@ -47,6 +47,7 @@ export default async function AttractionPage({ params }: Props) {
   const mapLabel = language === 'zh' ? `在 Google 地图打开${content.name}` : `Open ${content.name} in Google Maps`;
   const url = nearbyAlternates(locale, slug).canonical;
   const lodging = lodgingByArea[place.area as keyof typeof lodgingByArea][language];
+  const dayPlanPlace = places.find((item) => item.slug === place.dayPlanSlug);
   const related = places.filter((item) => item.slug !== slug && item.area === place.area).slice(0, 4);
 
   return (
@@ -116,6 +117,7 @@ export default async function AttractionPage({ params }: Props) {
           <h2 className={heading}>{copy.history}</h2>
           <h3 className="font-display mb-2 text-xl font-semibold">{copy.highlights}</h3>
           <p>{content.history}</p>
+          <p className="mt-3">{content.observe}</p>
         </section>
         <section>
           <h2 className={heading}>{copy.route}</h2>
@@ -126,6 +128,15 @@ export default async function AttractionPage({ params }: Props) {
         <section>
           <h2 className={heading}>{copy.notes}</h2>
           <p>{content.notes}</p>
+        </section>
+        <section className="rounded-xl p-5" style={{ background: 'var(--bg-tertiary)' }}>
+          <h2 className={heading}>{language === 'zh' ? '当天行程怎么排' : 'How to fit this into your day'}</h2>
+          <p>{content.dayPlan}</p>
+          {dayPlanPlace && (
+            <a className={`${link} mt-3 inline-block`} href={`/${locale}/nearby/${dayPlanPlace.slug}`}>
+              {dayPlanPlace[language].name}
+            </a>
+          )}
         </section>
         <section>
           <h2 className={heading}>{copy.photo}</h2>
