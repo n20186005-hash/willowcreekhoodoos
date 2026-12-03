@@ -47,6 +47,7 @@ export default async function AttractionPage({ params }: Props) {
   const content = place[language];
   const copy = nearbyCopy[language];
   const map = placeMap(place.en.name, place.address);
+  const mapLabel = language === 'zh' ? `在 Google 地图打开${content.name}` : `Open ${content.name} in Google Maps`;
   const url = nearbyAlternates(locale, slug).canonical;
   const related = places.filter((item) => item.slug !== slug && item.area === place.area).slice(0, 4);
 
@@ -60,23 +61,29 @@ export default async function AttractionPage({ params }: Props) {
           {language === 'zh' && <p lang="en" className="mt-2" style={{ color: 'var(--text-secondary)' }}>{place.en.name}</p>}
           <p className="my-5 text-lg">{content.summary}</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <a className={link} href={map}>{copy.map}</a>
+            <a className={link} href={map}>{mapLabel}</a>
             <a className={link} href={place.visitor}>{copy.listing}</a>
             <a className={link} href="#visitor-reviews">{copy.reviews}</a>
           </div>
-          {place.image && (
-            <figure className="mt-6">
+        </div>
+        <section className="rounded-xl p-6" style={{ background: 'var(--bg-tertiary)' }}>
+          <h2 className={heading}>{language === 'zh' ? `关于${content.name}` : `About ${content.name}`}</h2>
+          {content.operator && (
+            <p>
+              <strong>{copy.operator}　</strong>
+              {place.management ? <a className={link} href={place.management}>{content.operator}</a> : content.operator}
+            </p>
+          )}
+          <p className="mt-2">{content.history}</p>
+          <a className={`${link} mt-2 inline-block`} href={place.visitor}>{copy.listing}</a>
+        </section>
+        {place.image && (
+          <figure className="mt-6">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img className="max-h-[28rem] w-full rounded-xl object-contain" src={place.image} alt={content.name} />
               <figcaption className="mt-2 text-sm"><a className={link} href={place.photoSource}>{language === 'zh' ? '实景照片' : 'Photo'} · {place.photoCredit}</a></figcaption>
-            </figure>
-          )}
-        </div>
-        <section className="rounded-xl p-6" style={{ background: 'var(--bg-tertiary)' }}>
-          <h2 className={heading}>{copy.about}</h2>
-          {content.operator && <p><strong>{copy.operator}　</strong>{content.operator}</p>}
-          <p className="mt-2">{content.about}</p>
-        </section>
+          </figure>
+        )}
         <section>
           <h2 className={heading}>{copy.details}</h2>
           <dl className="grid gap-2 rounded-xl border border-[var(--border-color)] p-5 sm:grid-cols-[1fr_3fr]">
@@ -92,7 +99,17 @@ export default async function AttractionPage({ params }: Props) {
         <section>
           <h2 className={heading}>{copy.gettingThere}</h2>
           <p>{content.transport}</p>
-          <a className={`${link} mt-2 inline-block`} href={map}>{copy.map}</a>
+          <a className={`${link} mt-2 inline-block`} href={map}>{mapLabel}</a>
+        </section>
+        <section>
+          <h2 className={heading}>{language === 'zh' ? '游览路线' : 'Suggested route'}</h2>
+          <ol className="list-decimal space-y-2 pl-6">
+            {content.route.map((step) => <li key={step}>{step}</li>)}
+          </ol>
+        </section>
+        <section>
+          <h2 className={heading}>{language === 'zh' ? '拍照机位' : 'Photo spot'}</h2>
+          <p>{content.photo}</p>
         </section>
         <section id="visitor-reviews">
           <h2 className={heading}>{copy.reviews}</h2>
@@ -107,6 +124,21 @@ export default async function AttractionPage({ params }: Props) {
                 <p className="mt-2">{answer}</p>
               </details>
             ))}
+            {related.length > 0 && (
+              <details className="rounded-xl border border-[var(--border-color)] p-4">
+                <summary className="cursor-pointer font-medium">
+                  {language === 'zh' ? '这一带还能顺路去哪？' : 'What else can I visit in this part of the valley?'}
+                </summary>
+                <ul className="mt-2 space-y-2">
+                  {related.slice(0, 2).map((item) => (
+                    <li key={item.slug}>
+                      <a className={link} href={`/${locale}/nearby/${item.slug}`}>{item[language].name}</a>
+                      {' · '}{item[language].summary}
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            )}
           </div>
         </section>
         <nav aria-label={copy.next}>
