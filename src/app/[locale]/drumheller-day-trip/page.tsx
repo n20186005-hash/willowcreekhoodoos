@@ -43,5 +43,5 @@ export default async function DrumhellerDayTripPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <TopicPage namespace={SLUG} />;
+  return <TopicPage namespace="drumhellerDayTrip" />;
 }

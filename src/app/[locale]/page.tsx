@@ -16,13 +16,12 @@ import AmenitiesSection from '@/components/AmenitiesSection';
 import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
 import Footer from '@/components/Footer';
+import NearbyLink from '@/components/NearbyLink';
 import JsonLd from '@/components/JsonLd';
 import {
-  ATTRACTION,
   SITE_ORIGIN,
   touristAttractionSchema,
   faqSchema,
-  breadcrumbSchema,
 } from '@/lib/seo';
 
 // Revalidate the page every 30 minutes so live weather stays reasonably fresh.
@@ -49,12 +48,6 @@ export default async function HomePage({
     })),
   );
 
-  const breadcrumbs = breadcrumbSchema([
-    { name: 'Willow Creek Hoodoos', url: selfUrl },
-    { name: 'Drumheller', url: ATTRACTION.mapsShareUrl },
-    { name: 'Alberta' },
-    { name: 'Canada' },
-  ]);
 
   return (
     <>
@@ -62,6 +55,7 @@ export default async function HomePage({
       <main>
         <Hero />
         <Intro />
+        <NearbyLink locale={locale} />
         <BasicInfo />
         <HoursSection />
         <TicketsSection />
@@ -81,7 +75,6 @@ export default async function HomePage({
       {/* Structured data: entity, FAQ, geographic breadcrumb */}
       <JsonLd data={tourism} />
       <JsonLd data={faqs} />
-      <JsonLd data={breadcrumbs} />
     </>
   );
 }
