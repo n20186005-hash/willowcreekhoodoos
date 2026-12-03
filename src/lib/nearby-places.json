@@ -43,7 +43,9 @@
       "kind": "Coal-mining heritage site",
       "hours": "The 2027 main season runs May through September, daily 10:00–17:00. Last entry is 16:00. Use the mine’s fall calendar for late-season dates.",
       "fees": "Site admission is CAD 16.95 for adults, CAD 13.50 for seniors and youth, and CAD 9.50 for ages 3–5. Ages 0–2 enter free. Guided experiences cost extra.",
-      "notes": "Leave time between guided experiences. The yard, train and mine portal have separate meeting points."
+      "notes": "Leave time between guided experiences. The yard, train and mine portal have separate meeting points.",
+      "observe": "Follow one load of coal in your mind, from the elevated sorting structure to the tracks below. The height difference is easier to read from the yard than from directly beneath the building. Then look at the equipment at ground level to see how movement by rail shaped the layout.",
+      "dayPlan": "When visiting both mine and school, make your guided mine session the fixed appointment. The school adds the family side of the story and fits before or after your reserved time."
     },
     "zh": {
       "name": "阿特拉斯煤矿国家历史遗址",
@@ -80,9 +82,12 @@
       "kind": "煤矿历史遗址",
       "hours": "2027 年主要开放季为 5 月至 9 月，每天 10:00–17:00，16:00 停止入场。秋季行程按矿场日历安排。",
       "fees": "成人场地票 16.95 加元，长者及青少年 13.50 加元，3 至 5 岁 9.50 加元，2 岁及以下免费。导览另收费。",
-      "notes": "不同导览之间留好衔接时间，矿场院落、矿车和矿口各有集合点。"
+      "notes": "不同导览之间留好衔接时间，矿场院落、矿车和矿口各有集合点。",
+      "observe": "站在矿场院落，顺着一批煤的运输方向，从架高的分拣建筑看到下方轨道。站远一点更容易看清高差，再观察地面设备怎样围绕铁路布置。",
+      "dayPlan": "煤矿和学校一起游览时，先锁定矿场导览的时段。学校展示的是矿工家庭的生活，可以放在预约前或后。"
     },
-    "minutes": "60–120"
+    "minutes": "60–120",
+    "dayPlanSlug": "east-coulee-school-museum"
   },
   {
     "slug": "badlands-amphitheatre",
@@ -128,7 +133,9 @@
       "kind": "Outdoor performing arts venue",
       "hours": "Visit on an event date. Use the door and curtain times on the performance listing.",
       "fees": "Tickets are sold by event. Use the selected show page for seat categories and prices.",
-      "notes": "Keep tickets handy between parking and the seating bowl, especially when arriving after dark."
+      "notes": "Keep tickets handy between parking and the seating bowl, especially when arriving after dark.",
+      "observe": "Before the performance, look from the seating bowl toward the stage and trace how the coulee slopes rise beyond the constructed set. The difference between the natural backdrop and the built scenery is clearest before the lights take over.",
+      "dayPlan": "Keep the performance as the anchor. Use an earlier daylight slot for the riverfront, then head to the venue with enough time to walk from event parking to your seating section."
     },
     "zh": {
       "name": "荒地露天剧场",
@@ -165,9 +172,12 @@
       "kind": "露天表演场地",
       "hours": "安排在演出日到访，以节目页列出的入场和开演时间安排行程。",
       "fees": "按活动售票，在所选节目页查看座席与票价。",
-      "notes": "从停车区走向观众席时把票放在随手可取处，天黑后尤其实用。"
+      "notes": "从停车区走向观众席时把票放在随手可取处，天黑后尤其实用。",
+      "observe": "开演前从座区看向舞台，沿布景外缘观察沟谷如何向上包围剧场。灯光亮起前，天然岩坡和人工布景的区别最清楚。",
+      "dayPlan": "把演出定为当天的固定时段，白天先去河滨散步，再留出从活动停车区步行到座席的时间。"
     },
-    "minutes": "120–180"
+    "minutes": "120–180",
+    "dayPlanSlug": "newcastle-beach-boat-launch"
   },
   {
     "slug": "badlands-historical-centre",
@@ -213,7 +223,9 @@
       "kind": "Local history museum",
       "hours": "Use the centre’s visitor listing or call 403-823-2593 to plan your visit.",
       "fees": "Ask the museum about admission when confirming opening times, especially for a group.",
-      "notes": "Allow time to see the exhibits before leaving for a timed tour in East Coulee."
+      "notes": "Allow time to see the exhibits before leaving for a timed tour in East Coulee.",
+      "observe": "Treat the collection as a way into the town’s own story. Pick a household or business object and ask what kind of work, travel or home life it reflects. That gives the short downtown visit a different focus from the valley’s fossil stops.",
+      "dayPlan": "Walk from the museum’s 1 Street East entrance toward the downtown cinema frontage. The two stops work for a town-history walk, even if you only see the cinema exterior between screenings."
     },
     "zh": {
       "name": "荒地历史中心",
@@ -250,9 +262,12 @@
       "kind": "地方历史博物馆",
       "hours": "从历史中心的游览页面查看开放安排，也可致电 403-823-2593。",
       "fees": "联系馆方安排开放时段时可一并询问门票，团体游尤其适合提前联系。",
-      "notes": "接东库利定时导览时，提前为馆内展品留出时间。"
+      "notes": "接东库利定时导览时，提前为馆内展品留出时间。",
+      "observe": "把馆里的物件当作认识小镇的线索。挑一件家用品或商业用品，想想它反映的是怎样的工作、出行或家庭生活，就能看出这座博物馆与河谷化石景点的区别。",
+      "dayPlan": "从馆舍的东 1 街入口步行到镇中心电影院。就算场次之间只看影院外观，两站也能组成一段镇史散步。"
     },
-    "minutes": "30–60"
+    "minutes": "30–60",
+    "dayPlanSlug": "napier-theatre"
   },
   {
     "slug": "barneys-adventure-park",
@@ -298,7 +313,9 @@
       "kind": "Outdoor family adventure park",
       "hours": "This is a seasonal park. Choose the operating date first, then check the daily activity timetable.",
       "fees": "Day or season passes cover the main activities. Water Wars and gemstone mining are separately priced.",
-      "notes": "Agree on a meeting point before splitting up between the three outdoor zones."
+      "notes": "Agree on a meeting point before splitting up between the three outdoor zones.",
+      "observe": "Start in one zone and use its theme to guide your time. Boomtown is the mining-themed choice, the Barnyard suits animal-focused visits, and the Boneyard is the natural starting point for children who came for dinosaurs.",
+      "dayPlan": "Give the outdoor park its own block of time. If combining it with the Royal Tyrrell Museum, work around the museum ticket slot and keep enough time for the children to play before moving on."
     },
     "zh": {
       "name": "巴尼冒险乐园",
@@ -335,9 +352,12 @@
       "kind": "户外亲子乐园",
       "hours": "园区季节性开放，先选营业日，再查当天分项活动时间表。",
       "fees": "日票或季票包含主要项目，水弹游戏和宝石采掘另收费。",
-      "notes": "同行者分头去三个户外区前，先约好集合点。"
+      "notes": "同行者分头去三个户外区前，先约好集合点。",
+      "observe": "先进一个主题区再慢慢玩。想看采煤主题选矿业小镇，喜欢动物去农场区，为恐龙而来的孩子可以从恐龙区开始。",
+      "dayPlan": "给户外乐园单留一段时间。与皇家泰瑞尔古生物博物馆同游时，先记下博物馆入场时段，再为孩子在乐园玩耍留足时间。"
     },
-    "minutes": "120–240"
+    "minutes": "120–240",
+    "dayPlanSlug": "royal-tyrrell-museum"
   },
   {
     "slug": "caracol-clay-studio",
@@ -383,7 +403,9 @@
       "kind": "Pottery studio and gallery",
       "hours": "The studio lists daily opening from May 1 through October 1, with appointments available outside that period.",
       "fees": "Contact the studio directly for a visit. Pottery purchases are priced by item.",
-      "notes": "The studio is a working space. Stay in the visitor gallery unless invited farther inside."
+      "notes": "The studio is a working space. Stay in the visitor gallery unless invited farther inside.",
+      "observe": "Look at the rim, handle and surface of a few pieces before choosing a favourite. Repeated forms make small differences in hand-building and finish easier to see than when comparing very different objects.",
+      "dayPlan": "Use the studio as a small East Coulee stop after the school museum. A seasonal gallery visit fits between the village’s mining history and the next stop on Highway 10."
     },
     "zh": {
       "name": "卡拉科尔陶艺工作室",
@@ -420,9 +442,12 @@
       "kind": "陶艺工作室与展售空间",
       "hours": "工作室公布 5 月 1 日至 10 月 1 日每日开放，其余时间可预约。",
       "fees": "直接联系工作室安排到访，陶器按件标价。",
-      "notes": "这里仍在制陶，参观留在访客展厅，受邀后再进工作区。"
+      "notes": "这里仍在制陶，参观留在访客展厅，受邀后再进工作区。",
+      "observe": "先看几件器物的口沿、把手和表面，再挑自己喜欢的一件。比较形状相近的作品，更容易看出手工成型和表面处理的细微变化。",
+      "dayPlan": "看完学校博物馆，可以在东库利再停一站看陶艺。展厅到访可安排在村内矿业历史参观和 10 号公路下一站之间。"
     },
-    "minutes": "20–40"
+    "minutes": "20–40",
+    "dayPlanSlug": "east-coulee-school-museum"
   },
   {
     "slug": "dorothy",
@@ -468,7 +493,9 @@
       "kind": "Historic prairie hamlet",
       "hours": "Walk the public streets in daylight. Arrange any indoor visit using the community contacts.",
       "fees": "Plan a public-street walk. Building rentals and special events have their own arrangements.",
-      "notes": "Leave driveways and building entrances clear while photographing village exteriors."
+      "notes": "Leave driveways and building entrances clear while photographing village exteriors.",
+      "observe": "Start with the churches and then look toward the grain elevator from public ground. The contrast between the small congregational buildings and the vertical grain structure helps explain the different roles they played in village life.",
+      "dayPlan": "Put Dorothy after East Coulee if driving east from the Hoodoos. Buy food and water before leaving town and set aside enough daylight for building exteriors and the return drive."
     },
     "zh": {
       "name": "多萝西村",
@@ -505,10 +532,13 @@
       "kind": "草原历史村落",
       "hours": "白天沿公共街道参观。希望入内时，按社区联系方式先安排。",
       "fees": "公共街道适合自助步行，建筑租用及特别活动另有安排。",
-      "notes": "拍村内建筑外观时避开住户车道及建筑入口。"
+      "notes": "拍村内建筑外观时避开住户车道及建筑入口。",
+      "observe": "先看教堂，再从公共区域望向谷物升降塔。对照低矮的礼拜建筑和高耸粮塔，能看出它们当年在村落生活中各自承担的功能。",
+      "dayPlan": "从石柱群向东自驾时，可把多萝西村放在东库利之后。先在镇上买好水和食物，留足看建筑外观和返程所需的白天时间。"
     },
     "management": "https://specialareas.ab.ca/wp-content/uploads/2016/09/index.pdf",
-    "minutes": "25–45"
+    "minutes": "25–45",
+    "dayPlanSlug": "east-coulee-school-museum"
   },
   {
     "slug": "drumheller-aquaplex",
@@ -554,7 +584,9 @@
       "kind": "Municipal swimming centre",
       "hours": "Use the town’s public-swim timetable to pick a session. Pool programmes use different time slots.",
       "fees": "Use the town’s Aquaplex price sheet for drop-in rates and passes.",
-      "notes": "Pack swimwear and a towel separately if you are following a riverfront walk with a swim."
+      "notes": "Pack swimwear and a towel separately if you are following a riverfront walk with a swim.",
+      "observe": "Pick a public swim session before planning the rest of the afternoon. A swim has changing time at both ends, while the outdoor spray park is a shorter warm-weather stop where children can leave straight from the plaza.",
+      "dayPlan": "The indoor pool and the outdoor spray park can serve different parts of a family day. If the weather is unsettled, keep the indoor session fixed and use the outdoor stop when conditions suit."
     },
     "zh": {
       "name": "德兰赫勒游泳中心",
@@ -591,9 +623,12 @@
       "kind": "市营游泳中心",
       "hours": "按镇政府的公众游泳时间表选时段，各类泳池活动分时进行。",
       "fees": "单次入场和通行票按镇政府公布的泳池价目表选择。",
-      "notes": "河滨散步后接着游泳，可把泳衣和毛巾单独放在方便取用的袋子里。"
+      "notes": "河滨散步后接着游泳，可把泳衣和毛巾单独放在方便取用的袋子里。",
+      "observe": "先选定公众游泳场次，再排下午行程。室内游泳前后都需留更衣时间，暖天的户外喷水区则适合在广场旁短停。",
+      "dayPlan": "室内泳池与户外喷水区适合放在亲子行程的不同环节。天气变化时，先定室内场次，户外活动留给路况和天气合适的时段。"
     },
-    "minutes": "60–90"
+    "minutes": "60–90",
+    "dayPlanSlug": "rotary-spray-park"
   },
   {
     "slug": "east-coulee-school-museum",
@@ -639,7 +674,9 @@
       "kind": "School and mining-community museum",
       "hours": "The museum publishes a seasonal timetable and takes enquiries for visits outside public hours.",
       "fees": "General admission is CAD 15 adult, CAD 10 student or senior and CAD 35 family. Ages six and under enter free.",
-      "notes": "Start with the old classroom if you have a timed mine tour later in the day."
+      "notes": "Start with the old classroom if you have a timed mine tour later in the day.",
+      "observe": "In the classroom, read the everyday details before moving on to the household exhibits. The desk layout and classroom routine offer a way to explain coal-town history to children through a familiar setting.",
+      "dayPlan": "Pair the school with Atlas if you want to see how mining employment shaped family life. Leave the mine’s reserved tour enough travel and check-in time when deciding which to visit first."
     },
     "zh": {
       "name": "东库利学校博物馆",
@@ -676,9 +713,12 @@
       "kind": "学校与煤矿社区博物馆",
       "hours": "馆方按季节公布时段，公众开放时间以外可联系预约。",
       "fees": "成人票 15 加元，学生及长者 10 加元，家庭票 35 加元，6 岁及以下免费。",
-      "notes": "稍后有定时煤矿导览的话，进馆先看旧教室。"
+      "notes": "稍后有定时煤矿导览的话，进馆先看旧教室。",
+      "observe": "在教室先读日常课堂细节，再看家庭生活展。课桌摆法与一天的上课流程都是孩子熟悉的话题，容易借此讲明矿区小镇的历史。",
+      "dayPlan": "想看矿业工作怎样影响家庭生活，可把学校和阿特拉斯煤矿一起排。定先后顺序时，给已预约的矿场导览留足车程和报到时间。"
     },
-    "minutes": "45–75"
+    "minutes": "45–75",
+    "dayPlanSlug": "atlas-coal-mine-national-historic-site"
   },
   {
     "slug": "horseshoe-canyon",
@@ -724,7 +764,9 @@
       "kind": "Badlands canyon and lookout",
       "hours": "The county closes the site seasonally. Use its canyon page to check reopening and trail access before driving out.",
       "fees": "Check the county’s visitor notice for vehicle access and parking charges before setting out.",
-      "notes": "Keep to marked routes and turn back if the canyon path is wet or closed."
+      "notes": "Keep to marked routes and turn back if the canyon path is wet or closed.",
+      "observe": "From the rim, use the curved canyon outline to orient yourself before picking out individual gullies. Light and dark sides often reveal different details, so take time at the lookout even when you plan to walk farther.",
+      "dayPlan": "Treat the rim as the primary stop if anyone wants to avoid the climb back up. Keep a trail descent optional, and carry the daylight left over into a downtown stop rather than racing the weather."
     },
     "zh": {
       "name": "马蹄峡谷",
@@ -761,9 +803,12 @@
       "kind": "荒地峡谷与观景台",
       "hours": "县政府对峡谷实施季节性关闭，出发前看景区公告的重开日期与步道通行信息。",
       "fees": "驾车前先看县政府公告中的入场和停车收费安排。",
-      "notes": "沿标示线路走，峡谷路面湿滑或步道封闭时就从观景台折返。"
+      "notes": "沿标示线路走，峡谷路面湿滑或步道封闭时就从观景台折返。",
+      "observe": "先在峡缘沿弯曲的谷形看清方位，再找分叉的冲沟。亮面和阴影能看出不同岩层细节，即使准备下走也值得先在观景台停留。",
+      "dayPlan": "同行者想避开返程爬坡时，直接以峡缘观景为主。把下探步道当可选项，剩余白天可以从容回镇中心再看一站。"
     },
-    "minutes": "30–90"
+    "minutes": "30–90",
+    "dayPlanSlug": "worlds-largest-dinosaur"
   },
   {
     "slug": "horsethief-canyon",
@@ -809,7 +854,9 @@
       "kind": "Public roadside lookout",
       "hours": "Plan a daylight stop at the signed lookout. The land below the viewpoint is private.",
       "fees": "Use the public lookout as a roadside stop. There is no bookable descent into the canyon.",
-      "notes": "Use the turnout to stop and keep photography inside the public viewing area."
+      "notes": "Use the turnout to stop and keep photography inside the public viewing area.",
+      "observe": "Use the lookout as a cross-section of the valley: sight along the riverward folds first, then compare which ledges and bands line up across neighbouring slopes. A long lens helps isolate layers you can see from the public area.",
+      "dayPlan": "Place the lookout on the North Dinosaur Trail portion of the day. Add the Bleriot Ferry only after checking that it is operating, and keep a return via Drumheller in mind."
     },
     "zh": {
       "name": "盗马人峡谷",
@@ -846,9 +893,12 @@
       "kind": "公共公路观景点",
       "hours": "白天到有标识的观景区停留，台下坡地为私人土地。",
       "fees": "行程安排在公共观景区，到此看谷景后从停车区折返。",
-      "notes": "停车使用指定停车带，拍照留在公共观景区域。"
+      "notes": "停车使用指定停车带，拍照留在公共观景区域。",
+      "observe": "把观景点当作查看峡谷横断面的位置，先顺着冲沟望向河谷，再对比两侧山坡哪些岩层彼此呼应。较长焦距就能从公共区域拍清远处条带。",
+      "dayPlan": "把观景台放进北恐龙公路行程。先查布莱里奥渡轮通航再安排过河，同时记好经德兰赫勒返回的公路路线。"
     },
-    "minutes": "15–30"
+    "minutes": "15–30",
+    "dayPlanSlug": "bleriot-ferry"
   },
   {
     "slug": "kirks-alpaca-farm",
@@ -894,7 +944,9 @@
       "kind": "Alpaca farm and playground",
       "hours": "Choose a farm visit time through the operator’s booking page.",
       "fees": "Use the booking page for the selected visit and party size.",
-      "notes": "Plan breaks between the animal visit and playground, particularly with toddlers."
+      "notes": "Plan breaks between the animal visit and playground, particularly with toddlers.",
+      "observe": "Spend a few minutes observing the herd before approaching the visitor interaction area. Compare the animals’ fleece and colouring, and let staff indicate when and where food can be offered.",
+      "dayPlan": "Make the farm the anchor for the rural part of the day. Keep a playground pause in your schedule and plan the next meal before the drive back through the countryside."
     },
     "zh": {
       "name": "柯克羊驼农场",
@@ -931,9 +983,12 @@
       "kind": "羊驼农场与游乐区",
       "hours": "通过农场预约页面选到访时段。",
       "fees": "按到访场次和同行人数查看预约费用。",
-      "notes": "看动物和去游乐区之间留个休息时段，带幼童尤其方便。"
+      "notes": "看动物和去游乐区之间留个休息时段，带幼童尤其方便。",
+      "observe": "进互动区前先观察一会儿羊驼群，比较毛质和毛色。何时喂食、在哪喂，按工作人员指引来。",
+      "dayPlan": "把农场当作乡村行程的主站，给孩子留时间在游乐区休息，开车穿过乡间返程前先安排好下一餐。"
     },
-    "minutes": "60–90"
+    "minutes": "60–90",
+    "dayPlanSlug": ""
   },
   {
     "slug": "michichi-creek-boardwalk",
@@ -979,7 +1034,9 @@
       "kind": "Wetland interpretive trail",
       "hours": "Use the trail during daylight and check Starland County notices before visiting after wet weather.",
       "fees": "Plan the boardwalk as a short day visit. A campsite booking is a separate arrangement.",
-      "notes": "Let walkers pass at the wider points on the boardwalk instead of stopping on a narrow section."
+      "notes": "Let walkers pass at the wider points on the boardwalk instead of stopping on a narrow section.",
+      "observe": "Watch where open water meets the reeds and compare that edge with the higher, drier ground beside the path. The trail signs explain how the wetland depends on the beaver dam, giving a purpose to each pause along the decking.",
+      "dayPlan": "Treat the boardwalk as its own short walk from the campground entrance. If adding a northern heritage stop, do the wetland first while there is good daylight for looking across the water."
     },
     "zh": {
       "name": "米奇奇溪木栈道",
@@ -1016,9 +1073,12 @@
       "kind": "湿地解说步道",
       "hours": "白天走步道，雨后到访前先看斯塔兰县通行公告。",
       "fees": "栈道可作短程日间游览，住宿营位另行预约。",
-      "notes": "在较宽处停下给游客让行，避免堵住窄栈道。"
+      "notes": "在较宽处停下给游客让行，避免堵住窄栈道。",
+      "observe": "看开阔水面在何处接上芦苇，再对照步道旁较高、较干的地面。解说牌讲海狸坝如何留住水，沿木栈道每停一处都更容易看明白。",
+      "dayPlan": "从营地入口单独安排一段短程栈道。还想去北边的历史村落时，先在白天光线足的时段走湿地，方便观察水面。"
     },
-    "minutes": "25–45"
+    "minutes": "25–45",
+    "dayPlanSlug": "rowley-ghost-town"
   },
   {
     "slug": "napier-theatre",
@@ -1064,7 +1124,9 @@
       "kind": "Historic single-screen cinema",
       "hours": "Opening follows the screening schedule. Check the start time for the film you want.",
       "fees": "Admission is by screening. Use the current listing or box office for ticket prices.",
-      "notes": "Leave time to reach the entrance and get snacks before the film starts."
+      "notes": "Leave time to reach the entrance and get snacks before the film starts.",
+      "observe": "Give the street-facing entrance a minute before going in. A single screen makes the marquee and the specific showtime part of the experience: decide which film to watch before arranging arrival.",
+      "dayPlan": "Walk the downtown blocks before the screening. If the local history museum is open on your date, use it as the afternoon stop and keep the cinema for your scheduled evening film."
     },
     "zh": {
       "name": "内皮尔电影院",
@@ -1101,9 +1163,12 @@
       "kind": "历史单银幕影院",
       "hours": "按排片开放，先看所选影片的开场时间。",
       "fees": "按场次售票，票价见当日片单或影院售票处。",
-      "notes": "开演前留点时间找入口、买零食。"
+      "notes": "开演前留点时间找入口、买零食。",
+      "observe": "进去前先在沿街入口停一下。单银幕影院的门头和当日排片就是体验的一部分，先挑想看的片，再决定到场时间。",
+      "dayPlan": "开演前可以先逛市中心街区。当天历史中心开放的话，下午看小镇历史，晚上按预约场次回影院。"
     },
-    "minutes": "90–150"
+    "minutes": "90–150",
+    "dayPlanSlug": "badlands-historical-centre"
   },
   {
     "slug": "rosebud-theatre",
@@ -1149,7 +1214,9 @@
       "kind": "Professional village theatre",
       "hours": "Follow the calendar for the Opera House or Studio Stage. Arrive at the door printed on your ticket.",
       "fees": "Prices vary by production, seating and meal option. Check whether your ticket includes the Mercantile buffet.",
-      "notes": "Use the venue address on your ticket to choose where to park and walk."
+      "notes": "Use the venue address on your ticket to choose where to park and walk.",
+      "observe": "Read which building is printed on the ticket before setting off. The Opera House and Studio Stage work as separate theatre experiences, and an included meal can have a different arrival time and address.",
+      "dayPlan": "Use the Centennial Museum for a daytime visit and keep the theatre as the timed event. If both are on the same day, choose a short Main Street walk so you can reach the right door before curtain."
     },
     "zh": {
       "name": "罗斯巴德剧院",
@@ -1186,9 +1253,12 @@
       "kind": "村镇职业剧院",
       "hours": "按歌剧院或工作室舞台的节目日历安排行程，走票面标注的入口。",
       "fees": "票价按剧目、座席和用餐组合变化，订票时看是否包含 Mercantile 自助餐。",
-      "notes": "根据票面所列场地选停车和步行路线。"
+      "notes": "根据票面所列场地选停车和步行路线。",
+      "observe": "出发前先看票上写的是哪栋楼。歌剧院和工作室舞台是两处不同场地，含餐的票还要另外核对用餐时间与地点。",
+      "dayPlan": "白天可逛百年纪念博物馆，剧院按固定场次安排。两站同天时，主街散步走短线，开演前留足时间找到对应入口。"
     },
-    "minutes": "120–180"
+    "minutes": "120–180",
+    "dayPlanSlug": "rosebud-centennial-museum"
   },
   {
     "slug": "royal-tyrrell-museum",
@@ -1234,7 +1304,9 @@
       "kind": "Palaeontology museum",
       "hours": "May 15–August 31: daily 09:00–21:00. September 1–May 14: Tuesday–Sunday 10:00–17:00, with holiday exceptions.",
       "fees": "Adult CAD 25, senior CAD 16, youth CAD 12 and family CAD 55. Ages six and under need a free timed ticket.",
-      "notes": "Finish the indoor galleries before starting a separate outdoor trail loop."
+      "notes": "Finish the indoor galleries before starting a separate outdoor trail loop.",
+      "observe": "Choose one skeleton in Dinosaur Hall and look at it in profile before focusing on the skull or tail. Then visit the preparation displays to understand the work between a fossil find and a gallery mount.",
+      "dayPlan": "Use the timed museum ticket to set the day’s order. If the galleries run long, keep Midland’s outdoor coal route or day-use walk as an optional second stop rather than rushing the exhibits."
     },
     "zh": {
       "name": "皇家泰瑞尔古生物博物馆",
@@ -1271,9 +1343,12 @@
       "kind": "古生物博物馆",
       "hours": "5 月 15 日至 8 月 31 日每日 09:00–21:00。9 月 1 日至次年 5 月 14 日周二至周日 10:00–17:00，节假日另有安排。",
       "fees": "成人 25 加元，长者 16 加元，青少年 12 加元，家庭票 55 加元。6 岁及以下也需免费时段票。",
-      "notes": "先看完室内展厅，再决定要不要走户外环线。"
+      "notes": "先看完室内展厅，再决定要不要走户外环线。",
+      "observe": "在恐龙大厅选一具先从侧面看全身，再观察头骨或尾部。接着去看清修展，弄清一件化石从出土到装架之间经历了哪些工作。",
+      "dayPlan": "用博物馆入场时段来定当天顺序。展厅看得久，就把米德兰户外矿业步道或日间散步当作可选第二站，不必赶着离开展厅。"
     },
-    "minutes": "120–180"
+    "minutes": "120–180",
+    "dayPlanSlug": "midland-provincial-park"
   },
   {
     "slug": "worlds-largest-dinosaur",
@@ -1319,7 +1394,9 @@
       "kind": "Landmark sculpture and lookout",
       "hours": "The operator lists 10:00–17:30 for the visitor centre. Check the separate climb timetable and last admission.",
       "fees": "Climb tickets are CAD 5 per person or CAD 15 for a qualifying family of up to eight. Ages five and under climb free.",
-      "notes": "Agree whether everyone will climb before buying tickets, and choose a plaza meeting point if the group splits."
+      "notes": "Agree whether everyone will climb before buying tickets, and choose a plaza meeting point if the group splits.",
+      "observe": "Look at Tyra from far enough back to see the full silhouette. Inside, the staircase changes the experience from a plaza photo stop to a lookout over downtown. Choose the level of visit that suits your group before joining the queue.",
+      "dayPlan": "Keep a plaza meeting point for anyone skipping the stairs. In spray season, the nearby outdoor water area is an easy second activity without moving the car."
     },
     "zh": {
       "name": "世界最大恐龙雕像",
@@ -1356,9 +1433,12 @@
       "kind": "地标雕像与观景台",
       "hours": "运营方公布的游客中心时段为 10:00–17:30，登顶按独立时刻及最后进场时间安排。",
       "fees": "登顶票每人 5 加元，符合条件的家庭票 15 加元、最多八人，5 岁及以下免费。",
-      "notes": "购票前先确定谁登顶，分开行动时在广场约好会合点。"
+      "notes": "购票前先确定谁登顶，分开行动时在广场约好会合点。",
+      "observe": "先从广场较远处看泰拉全身。走进内部楼梯后，体验会从广场拍照变成俯瞰市中心。排队前先决定同行者想过哪一关。",
+      "dayPlan": "留在地面的同行者可在广场约好会合点。喷水公园运行季内，第二站可直接步行去玩水，无需挪车。"
     },
-    "minutes": "20–40"
+    "minutes": "20–40",
+    "dayPlanSlug": "rotary-spray-park"
   },
   {
     "slug": "11-bridges-to-wayne",
@@ -1404,7 +1484,9 @@
       "kind": "Scenic highway drive",
       "hours": "Drive during daylight and use Alberta 511 for road conditions before setting out.",
       "fees": "This route uses a public highway. Any meal, attraction or event in Wayne is a separate stop.",
-      "notes": "Let oncoming vehicles clear narrow crossings and stop for pictures only off the roadway in a legal place."
+      "notes": "Let oncoming vehicles clear narrow crossings and stop for pictures only off the roadway in a legal place.",
+      "observe": "The repeated crossings are the point of the drive. Watch how the creek bends back under the road as the valley narrows, and save any longer photo stop for a lawful pull-off or Wayne itself.",
+      "dayPlan": "Start and finish with your turnaround in mind. Rosedale also gives you access to the Star Mine Suspension Bridge, which makes a separate walking stop before or after the drive."
     },
     "zh": {
       "name": "韦恩十一桥公路",
@@ -1441,9 +1523,12 @@
       "kind": "风景公路",
       "hours": "建议白天行车，出发前通过 Alberta 511 查路况。",
       "fees": "路线经过公共公路。韦恩村的餐饮、场馆或活动另作安排。",
-      "notes": "窄桥前给对向车留出通行空间，拍照只在路外合法停车处停下。"
+      "notes": "窄桥前给对向车留出通行空间，拍照只在路外合法停车处停下。",
+      "observe": "这一段公路的看点就在连续过桥。沟谷变窄时留意溪水如何反复绕回路下，想停车多拍几张，就找合法停车带或到韦恩再停。",
+      "dayPlan": "上路时先记好折返点。罗斯代尔还可以去星矿吊桥，适合在自驾前后另排一段步行。"
     },
-    "minutes": "25–45"
+    "minutes": "25–45",
+    "dayPlanSlug": "star-mine-suspension-bridge"
   },
   {
     "slug": "bleriot-ferry",
@@ -1489,7 +1574,9 @@
       "kind": "Seasonal cable ferry",
       "hours": "The provincial schedule lists 08:00–23:00 from mid-spring to Labour Day weekend, then 08:00–19:00 through October 30. Check 511 before heading to the landing.",
       "fees": "The ferry crossing is free.",
-      "notes": "Follow crew directions when loading and keep the landing approach clear."
+      "notes": "Follow crew directions when loading and keep the landing approach clear.",
+      "observe": "From the waiting area, watch the deck meet the ramp and see how the cable crossing links the two sides of Highway 838. This stop is most interesting at river level, quite different from the high roadside canyon views.",
+      "dayPlan": "Check 511 Alberta before turning the ferry into a through route. If it is out of service, visit the lookout on the appropriate bank and drive back to town for the crossing."
     },
     "zh": {
       "name": "布莱里奥渡轮",
@@ -1526,9 +1613,12 @@
       "kind": "季节性缆索渡船",
       "hours": "省政府时刻表列出春季中段至劳动节周末每天 08:00–23:00，此后至 10 月 30 日每天 08:00–19:00。去渡口前看 511 通航状态。",
       "fees": "渡河免费。",
-      "notes": "上下船听从船员指引，保持渡口引道畅通。"
+      "notes": "上下船听从船员指引，保持渡口引道畅通。",
+      "observe": "在等候区看甲板如何靠上坡道，再观察缆索轮渡如何接通 838 号公路两端。这一站从水面高度看河谷，与高处的公路峡谷观景很不一样。",
+      "dayPlan": "决定经渡轮走通环线前先查 Alberta 511。停航时可选同岸的观景台，过河改走经镇中心的公路。"
     },
-    "minutes": "20–45"
+    "minutes": "20–45",
+    "dayPlanSlug": "horsethief-canyon"
   },
   {
     "slug": "dinosaur-trail-golf-country-club",
@@ -1574,7 +1664,9 @@
       "kind": "Golf course and practice facilities",
       "hours": "Select a tee time for an outdoor round. Check the clubhouse timetable for the range and simulators.",
       "fees": "Check the rate for a round, a cart or a practice session separately.",
-      "notes": "Keep to the marked course routes between holes, especially where the cliffs hide the next fairway."
+      "notes": "Keep to the marked course routes between holes, especially where the cliffs hide the next fairway.",
+      "observe": "Think about terrain when deciding how much to play. On the course, the coulee contours and blind sections reward looking at the hole layout before hitting. The range offers a shorter visit if your group only wants practice.",
+      "dayPlan": "Book around your tee time and leave the nearby roadside stops flexible. Little Church is a brief option on North Dinosaur Trail when you want a short stop before or after golf."
     },
     "zh": {
       "name": "恐龙公路高尔夫乡村俱乐部",
@@ -1611,9 +1703,12 @@
       "kind": "高尔夫球场与练习设施",
       "hours": "室外打一轮先订开球时段，练习场与模拟器按会所时段安排。",
       "fees": "球场轮次、球车与练习按各自价目选择。",
-      "notes": "洞间沿标示线路走，岩壁遮住下一段球道时尤其要留意标识。"
+      "notes": "洞间沿标示线路走，岩壁遮住下一段球道时尤其要留意标识。",
+      "observe": "选打球时长时可以把地形考虑进去。球道穿过冲沟，有些落点会被挡住，击球前先看球洞示意更实用。只想练习则选较短的练习场行程。",
+      "dayPlan": "把开球时间定下来，其余路边停留可以灵活调整。北恐龙公路上的小教堂适合打球前后短停。"
     },
-    "minutes": "60–240"
+    "minutes": "60–240",
+    "dayPlanSlug": "little-church"
   },
   {
     "slug": "drumheller-skatepark",
@@ -1659,7 +1754,9 @@
       "kind": "Public skatepark",
       "hours": "Use the park in daylight on a dry surface and follow the hours and conditions posted at the entrance.",
       "fees": "This is a public outdoor skatepark. Bring your own board, bike and protective equipment.",
-      "notes": "Wait for an open line before dropping in and move to the edge after finishing a run."
+      "notes": "Wait for an open line before dropping in and move to the edge after finishing a run.",
+      "observe": "Look over the park from the edge before choosing a line. The bowl’s transitions and the stairs and rails of the street section serve different riding styles, so start where you can see the entry and exit clearly.",
+      "dayPlan": "Let non-riders take the riverfront or plaza while the riders stay at the park. Agree on a meeting point near the public path before splitting up."
     },
     "zh": {
       "name": "德兰赫勒滑板公园",
@@ -1696,9 +1793,12 @@
       "kind": "公共滑板场",
       "hours": "在白天并且场地干燥时使用，遵守入口公布的开放与使用规定。",
       "fees": "这里是公共户外滑板场，自备滑板、自行车与护具。",
-      "notes": "线路空出来再入场，滑完后及时退到边缘。"
+      "notes": "线路空出来再入场，滑完后及时退到边缘。",
+      "observe": "先从边缘观察全场再选线路。碗池曲面的进出方式与街式区的台阶、扶手不同，先选能看清进出口的位置练习。",
+      "dayPlan": "滑手留在场内，其他同行者可以去河滨或广场。分开前先在公共步道旁约好会合位置。"
     },
-    "minutes": "30–60"
+    "minutes": "30–60",
+    "dayPlanSlug": "worlds-largest-dinosaur"
   },
   {
     "slug": "homestead-antique-museum",
@@ -1744,7 +1844,9 @@
       "kind": "Antiques and catalogue-house museum",
       "hours": "The museum announces reopening on Victoria Day weekend in 2027 and operates seasonally through September.",
       "fees": "Adult CAD 12, senior and student CAD 10, family CAD 40. Ages six and under enter free.",
-      "notes": "Give the catalogue house and gallery displays separate time if you are fitting the museum between two stops."
+      "notes": "Give the catalogue house and gallery displays separate time if you are fitting the museum between two stops.",
+      "observe": "Look at ordinary items before the catalogue house, then see how those objects fit into a compact home. The museum stop is most rewarding when you compare the examples of domestic life instead of rushing from one large exhibit to the next.",
+      "dayPlan": "This museum fits a North Dinosaur Trail day, but the two collections tell different stories. Use Homestead for household life and the Royal Tyrrell for prehistoric life."
     },
     "zh": {
       "name": "家园古董博物馆",
@@ -1781,9 +1883,12 @@
       "kind": "古董与邮购房屋博物馆",
       "hours": "馆方公布 2027 年维多利亚日周末重开，开放季延续至 9 月。",
       "fees": "成人 12 加元，长者及学生 10 加元，家庭票 40 加元，6 岁及以下免费。",
-      "notes": "行程夹在两站之间时，给邮购房屋和馆内展品各留一段时间。"
+      "notes": "行程夹在两站之间时，给邮购房屋和馆内展品各留一段时间。",
+      "observe": "先看普通家庭用品，再看它们怎样放进紧凑的邮购房屋。把不同家庭陈设互相对照，比匆忙从一件大展品走到下一件更容易理解以前的生活。",
+      "dayPlan": "这座馆适合和北恐龙公路景点同游。家园博物馆看过去的家庭生活，皇家泰瑞尔博物馆则看史前生命。"
     },
-    "minutes": "45–75"
+    "minutes": "45–75",
+    "dayPlanSlug": "royal-tyrrell-museum"
   },
   {
     "slug": "kaleidoscope-theatre",
@@ -1829,7 +1934,9 @@
       "kind": "Community theatre",
       "hours": "The theatre opens for scheduled productions. Check the selected performance time.",
       "fees": "Tickets are sold by production through the theatre society.",
-      "notes": "Go straight to the theatre door rather than walking through school entrances."
+      "notes": "Go straight to the theatre door rather than walking through school entrances.",
+      "observe": "Use the theatre society’s programme to choose a production first. The visit centres on a live performance, so finding the southwest door and getting to your seat matters more than arriving early to tour the school building.",
+      "dayPlan": "For an evening show, put food and outdoor sightseeing earlier. The theatre is on the east side of town, so a Highway 10 outing can finish there when a performance is scheduled."
     },
     "zh": {
       "name": "万花筒社区剧院",
@@ -1866,9 +1973,12 @@
       "kind": "社区剧院",
       "hours": "剧场按演出安排开放，以选定场次的时间入场。",
       "fees": "由剧院协会按剧目和场次售票。",
-      "notes": "到校后直接去剧院指定入口，避免绕进其他校门。"
+      "notes": "到校后直接去剧院指定入口，避免绕进其他校门。",
+      "observe": "先用剧团节目表选剧目。到访重点是演出，认准西南侧入口并按时就座，比提前到校舍随意走动更有用。",
+      "dayPlan": "晚上看戏时，餐饮和户外游览放在更早。剧场在镇东侧，演出日可把 10 号公路行程的最后一站排在这里。"
     },
-    "minutes": "90–150"
+    "minutes": "90–150",
+    "dayPlanSlug": "star-mine-suspension-bridge"
   },
   {
     "slug": "little-church",
@@ -1914,7 +2024,9 @@
       "kind": "Historic roadside chapel",
       "hours": "Make a daylight stop. For weddings or arranged use, contact the chamber of commerce.",
       "fees": "For a wedding booking, ask the chamber about its separate arrangements.",
-      "notes": "Keep the doorway clear while others enter or leave the six-seat chapel."
+      "notes": "Keep the doorway clear while others enter or leave the six-seat chapel.",
+      "observe": "Stand back near the public approach first so the doorway, steeple and valley setting all fit in view. The six pews and pulpit show the difference between the appearance of a church and the intimacy of this particular interior.",
+      "dayPlan": "Put this short stop on the same stretch of road as the museum. Keep it flexible around your museum ticket so a busy chapel doorway never puts the next timed slot at risk."
     },
     "zh": {
       "name": "德兰赫勒小教堂",
@@ -1951,9 +2063,12 @@
       "kind": "路边历史小教堂",
       "hours": "白天顺路停留，婚礼或预约使用请联系当地商会。",
       "fees": "如要预订婚礼，请向商会询问专门的场地安排。",
-      "notes": "六座小教堂空间紧凑，有人进出时先让开门口。"
+      "notes": "六座小教堂空间紧凑，有人进出时先让开门口。",
+      "observe": "先在公共入口附近退几步，让门、尖塔和河谷背景都进入视野。里面六个座位和小讲坛，能看出它虽有完整教堂外形，内部尺度却很亲近。",
+      "dayPlan": "小教堂和博物馆在同一路段，停留时间可随博物馆预约灵活调整。教堂门口人多时，先照顾后续固定的入场时段。"
     },
-    "minutes": "10–20"
+    "minutes": "10–20",
+    "dayPlanSlug": "royal-tyrrell-museum"
   },
   {
     "slug": "memorial-arena",
@@ -1999,7 +2114,9 @@
       "kind": "Municipal ice arena",
       "hours": "Check the town’s drop-in schedule for public skating and the team calendar for Dragons games.",
       "fees": "Public skating, rink hire and game tickets have separate prices and booking channels.",
-      "notes": "Bring a layer for the stands, even when it is warm outside."
+      "notes": "Bring a layer for the stands, even when it is warm outside.",
+      "observe": "Decide whether your visit is about getting onto the ice or watching the local team. Public skating and a game have different arrival routines, and a seat above rink level lets you follow how the players spread across the ice.",
+      "dayPlan": "Keep the arena time fixed and use the waterfront or plaza as a flexible daylight stop. If the group also wants swimming, check that the pool session fits before heading to the ice rink."
     },
     "zh": {
       "name": "德兰赫勒纪念冰场",
@@ -2036,9 +2153,12 @@
       "kind": "市营冰场",
       "hours": "公众滑冰查镇政府时刻表，龙队比赛查球队赛程。",
       "fees": "公众滑冰、冰场包租和比赛门票按各自价目与渠道办理。",
-      "notes": "即使室外暖和，坐冰场看台也可以带件外套。"
+      "notes": "即使室外暖和，坐冰场看台也可以带件外套。",
+      "observe": "先决定是亲自滑冰还是看本地球队。公众滑冰和球赛的入场流程不同，看球时从略高座位更容易观察球员如何铺开全场。",
+      "dayPlan": "先固定冰场场次，白天河滨或广场则灵活安排。还想游泳时，要先对好泳池和冰场各自的时段。"
     },
-    "minutes": "60–150"
+    "minutes": "60–150",
+    "dayPlanSlug": "drumheller-aquaplex"
   },
   {
     "slug": "midland-provincial-park",
@@ -2084,7 +2204,9 @@
       "kind": "Provincial park and coal heritage trails",
       "hours": "The park is day-use only. Check Alberta Parks advisories for track and day-use access.",
       "fees": "Provincial park day use is free here. Royal Tyrrell Museum admission is separate.",
-      "notes": "Use designated paths around the coal mining structures and leave machinery in place."
+      "notes": "Use designated paths around the coal mining structures and leave machinery in place.",
+      "observe": "Use the old office and mining machines to read the park as a former working landscape. On the path, compare the equipment with the open badlands around it and use the signs to connect the site to local mining history.",
+      "dayPlan": "Choose the Coal Mine day-use area for interpretation or McMullen Island for a picnic and paved trail connection. If adding the Royal Tyrrell Museum, give its ticket time priority."
     },
     "zh": {
       "name": "米德兰省立公园",
@@ -2121,9 +2243,12 @@
       "kind": "省立公园与煤矿遗产步道",
       "hours": "公园只供日间游览，出发前看艾伯塔省公园局关于步道和日间游览区的通行公告。",
       "fees": "这里的省立公园日间游览免费，皇家泰瑞尔博物馆另行购票。",
-      "notes": "看煤矿建筑时走指定步道，采煤设备原地观察。"
+      "notes": "看煤矿建筑时走指定步道，采煤设备原地观察。",
+      "observe": "把旧办公室和采煤设备放在一起看，能理解这里原本是怎样的生产场地。在步道上对照设备和周围开阔地貌，再结合解说牌看当地采煤史。",
+      "dayPlan": "看矿业解说选煤矿日间游览区，想野餐或走铺装步道则去麦克马伦岛。加上皇家泰瑞尔博物馆时，先按馆方入场时段排。"
     },
-    "minutes": "60–120"
+    "minutes": "60–120",
+    "dayPlanSlug": "royal-tyrrell-museum"
   },
   {
     "slug": "newcastle-beach-boat-launch",
@@ -2169,7 +2294,9 @@
       "kind": "Riverfront beach and boat launch",
       "hours": "Plan a daylight park visit and follow municipal notices for river and launch access.",
       "fees": "Use the public recreation area. Any equipment rental is arranged and priced separately.",
-      "notes": "Choose the nearby trail or playground if your group wants a riverfront stop without using the boat ramp."
+      "notes": "Choose the nearby trail or playground if your group wants a riverfront stop without using the boat ramp.",
+      "observe": "From the bank, identify the boat ramp before choosing a spot to linger. The river view, recreation paths and playground make this a useful stop even if nobody in the group is launching a boat.",
+      "dayPlan": "Connect the riverfront stop with a town outing instead of making it a separate long drive. Use the dry paths for a short walk and keep the ramp clear when vehicles or paddlers are using it."
     },
     "zh": {
       "name": "纽卡斯尔河滩与下水坡道",
@@ -2206,9 +2333,12 @@
       "kind": "河滩与船艇下水坡道",
       "hours": "白天游览，河岸及下水坡道按镇政府现场公告通行。",
       "fees": "可直接到公共休闲区游览，设备租借另行安排及收费。",
-      "notes": "只想在河边停留时，可选附近步道或游乐区，无需经过下水坡道。"
+      "notes": "只想在河边停留时，可选附近步道或游乐区，无需经过下水坡道。",
+      "observe": "到河岸先认清船艇下水坡道，再选停留位置。即使同行者不下水，也可以单独安排河景、休闲步道和游乐区。",
+      "dayPlan": "把河滨放进镇中心行程，无需专门来回开一趟。散步走干燥步道，车辆或划船游客使用坡道时让出下水通道。"
     },
-    "minutes": "30–60"
+    "minutes": "30–60",
+    "dayPlanSlug": "drumheller-aquaplex"
   },
   {
     "slug": "rosebud-centennial-museum",
@@ -2254,7 +2384,9 @@
       "kind": "Village heritage museum",
       "hours": "Use the museum’s public hours or call 403-820-2870 for an arranged visit.",
       "fees": "Admission is by donation.",
-      "notes": "If a theatre performance follows, ask for the walking guide at the start so you can choose a shorter village loop."
+      "notes": "If a theatre performance follows, ask for the walking guide at the start so you can choose a shorter village loop.",
+      "observe": "Use the furnished rooms as an introduction, then compare their household objects with the tools and stories in the ranch exhibits. Ask for the village walking guide at the start if you want to match indoor material to real streets and buildings.",
+      "dayPlan": "You can keep this stop short when theatre tickets set the schedule. Leave enough time to leave the museum, reach the correct Rosebud Theatre venue and check in."
     },
     "zh": {
       "name": "罗斯巴德百年纪念博物馆",
@@ -2291,9 +2423,12 @@
       "kind": "村镇历史博物馆",
       "hours": "按博物馆公众开放时间前往，预约参观可致电 403-820-2870。",
       "fees": "随喜捐赠入场。",
-      "notes": "接着看戏时，进馆先领步行指南，便于挑较短的村内线路。"
+      "notes": "接着看戏时，进馆先领步行指南，便于挑较短的村内线路。",
+      "observe": "先看布置过的旧居，再对比家庭用品与牧场展中的工具和故事。想把馆内内容和真实街道、建筑对应起来，进门就可先领村内步行指南。",
+      "dayPlan": "剧院票规定了时间的话，博物馆可短停。离馆后留够走到正确演出场地和报到的时间。"
     },
-    "minutes": "30–60"
+    "minutes": "30–60",
+    "dayPlanSlug": "rosebud-theatre"
   },
   {
     "slug": "rotary-spray-park",
@@ -2339,7 +2474,9 @@
       "kind": "Outdoor spray park",
       "hours": "The advertised season runs from Victoria Day weekend through Labour Day weekend. Follow town operating notices.",
       "fees": "The spray park is free.",
-      "notes": "Pack a dry layer and water shoes to make the transition back to the plaza easier."
+      "notes": "Pack a dry layer and water shoes to make the transition back to the plaza easier.",
+      "observe": "Use the dry edge to see how the spray area opens onto the plaza. Younger children can start at the edge and move farther in once they are comfortable, with shoes and a dry layer ready for the return to the plaza.",
+      "dayPlan": "Plan the dinosaur photo before water play if you want dry clothes in the picture. The outdoor spray park and indoor Aquaplex have separate schedules and work as alternatives for a family break."
     },
     "zh": {
       "name": "扶轮喷水公园",
@@ -2376,9 +2513,12 @@
       "kind": "户外喷水公园",
       "hours": "公布的运行季从维多利亚日周末至劳动节周末，开放以镇政府运行公告为准。",
       "fees": "喷水公园免费。",
-      "notes": "带干衣服和水鞋，玩完水返回广场更方便。"
+      "notes": "带干衣服和水鞋，玩完水返回广场更方便。",
+      "observe": "先从干燥的边缘看看喷水区如何接到广场。幼童可以从水花外围慢慢玩，准备水鞋和干衣服，方便玩完回广场。",
+      "dayPlan": "想穿干衣服拍恐龙照，可先拍再玩水。户外喷水公园和室内泳池各有时段，可按天气或孩子体力选一个。"
     },
-    "minutes": "30–60"
+    "minutes": "30–60",
+    "dayPlanSlug": "worlds-largest-dinosaur"
   },
   {
     "slug": "rowley-ghost-town",
@@ -2424,7 +2564,9 @@
       "kind": "Prairie heritage village",
       "hours": "Walk the public streets in daylight. For pizza night or a community event, use the published event schedule.",
       "fees": "Public-street sightseeing and event spending are separate. Pizza night raises money for maintenance.",
-      "notes": "Look at the elevators and shopfronts from the street and keep event entrances clear."
+      "notes": "Look at the elevators and shopfronts from the street and keep event entrances clear.",
+      "observe": "Walk the public side of Main Street and compare the surviving street-front buildings with the much taller grain elevators. The elevators are easiest to read as part of the old transport and storage landscape when you can see their relative position in the village.",
+      "dayPlan": "Separate an ordinary daylight exterior walk from pizza night. If you plan around the community event, use its announced date and give the northern drive a longer time window."
     },
     "zh": {
       "name": "罗利历史村",
@@ -2461,10 +2603,13 @@
       "kind": "草原历史村落",
       "hours": "白天沿村内公共街道步行，披萨夜或社区活动按日历安排。",
       "fees": "走街看外观即可游览。披萨夜另行消费，所得用于当地维护。",
-      "notes": "从街道看粮塔和老店面，活动入口留给进出的人。"
+      "notes": "从街道看粮塔和老店面，活动入口留给进出的人。",
+      "observe": "沿主街公共区域步行，将保存下来的老店面与高粮塔对照。看清粮塔相对村街的位置，更能理解当年运输和储粮的布局。",
+      "dayPlan": "把白天看建筑外观与披萨夜分开安排。为社区活动专程去时，以公布的日期为准，并为北段自驾留多一点时间。"
     },
     "management": "https://starlandcounty.com/vertical/sites/%7B27020476-4431-4EE6-9E32-5A73B290D9BC%7D/uploads/Starland_County_2022_Community_Profile.pdf",
-    "minutes": "30–60"
+    "minutes": "30–60",
+    "dayPlanSlug": "michichi-creek-boardwalk"
   },
   {
     "slug": "sandstone-lanes-bowling-alley",
@@ -2510,7 +2655,9 @@
       "kind": "Five-pin bowling alley",
       "hours": "Call 403-823-6677 for lane times and glow-bowling sessions.",
       "fees": "Ask for the lane rate and shoe-rental price together when booking.",
-      "notes": "A group can save setup time by confirming lane and shoe availability in one phone call."
+      "notes": "A group can save setup time by confirming lane and shoe availability in one phone call.",
+      "observe": "Watch a five-pin frame before the whole group starts. The narrower arrangement and different ball change the feel of the game, so beginners benefit from asking the desk to explain how scoring works.",
+      "dayPlan": "Reserve around a rainy or evening slot and keep travel between places simple. Leave time for shoes and lane setup so an hour on the schedule does not all go toward arrival."
     },
     "zh": {
       "name": "砂岩保龄球馆",
@@ -2547,9 +2694,12 @@
       "kind": "五柱保龄球馆",
       "hours": "电话 403-823-6677 可查询球道时段及荧光保龄球场次。",
       "fees": "订球道时一并问清球道费用和球鞋租金。",
-      "notes": "团体出发前一次电话问清球道和鞋码余量，到馆后更省时间。"
+      "notes": "团体出发前一次电话问清球道和鞋码余量，到馆后更省时间。",
+      "observe": "全组开打前先看一轮五柱保龄球。球瓶排列和用球不同，初学者可以先请柜台讲讲怎么计分。",
+      "dayPlan": "把球馆排在雨天或晚间，交通尽量走简单线路。给换鞋与分配球道留时间，别把预留的活动时间都花在报到上。"
     },
-    "minutes": "60–90"
+    "minutes": "60–90",
+    "dayPlanSlug": "napier-theatre"
   },
   {
     "slug": "star-mine-suspension-bridge",
@@ -2595,7 +2745,9 @@
       "kind": "Historic pedestrian suspension bridge",
       "hours": "Use the posted opening and access limits at the Rosedale approach. Plan a daylight visit.",
       "fees": "Treat the approach as a short public stop and use the posted visitor information for access arrangements.",
-      "notes": "Stay on the marked public approaches on both banks and respect any restrictions posted on the bridge."
+      "notes": "Stay on the marked public approaches on both banks and respect any restrictions posted on the bridge.",
+      "observe": "Look at the anchors, cables and bridge deck from the public approach before crossing. Comparing the line of the deck with the river below helps explain why a foot crossing mattered to the mining community.",
+      "dayPlan": "Use a short out-and-back from Rosedale, then choose either the Highway 10 Hoodoos direction or the Highway 10X drive to Wayne. Save time for the crossing itself rather than treating it as a shortcut."
     },
     "zh": {
       "name": "星矿吊桥",
@@ -2632,9 +2784,12 @@
       "kind": "历史步行吊桥",
       "hours": "建议白天到访，在罗斯代尔入口按现场开放与通行规定行走。",
       "fees": "可安排短程河岸停留，过桥依现场游览规定。",
-      "notes": "两岸都走标示的公共通道，遵守桥上张贴的通行规定。"
+      "notes": "两岸都走标示的公共通道，遵守桥上张贴的通行规定。",
+      "observe": "过桥前先从公共入口看锚固点、悬索和桥面。对比桥面与下面的河道位置，能理解这条步行通道为何对矿区居民重要。",
+      "dayPlan": "从罗斯代尔走一个短往返，再选沿 10 号公路去石柱群，或走 10X 号公路去韦恩。把吊桥当成一站游览，给过桥留时间。"
     },
-    "minutes": "15–30"
+    "minutes": "15–30",
+    "dayPlanSlug": "11-bridges-to-wayne"
   },
   {
     "slug": "western-gm-drumheller-gallery",
@@ -2680,7 +2835,9 @@
       "kind": "Rotating visual arts gallery",
       "hours": "Check the Badlands Community Facility schedule and the dates of the current library-run exhibition.",
       "fees": "Check the exhibition listing for any separately ticketed event or reception.",
-      "notes": "Start with the exhibition introduction before choosing individual works to spend more time with."
+      "notes": "Start with the exhibition introduction before choosing individual works to spend more time with.",
+      "observe": "Read the exhibition introduction before choosing the pieces you want to spend time with. A rotating show gives a different experience from a permanent museum collection, so check the artist and medium for your own visit date.",
+      "dayPlan": "Use the gallery inside the community facility as a short downtown stop between outdoor visits. The nearby local history centre complements it with material about Drumheller itself."
     },
     "zh": {
       "name": "西部通用德兰赫勒美术展厅",
@@ -2717,8 +2874,11 @@
       "kind": "轮换视觉艺术展厅",
       "hours": "对照荒地社区设施的开放时间与图书馆公布的当期展期。",
       "fees": "特别活动或开幕招待会是否需票，可在当期展览公告查看。",
-      "notes": "先读当期展览说明，再挑几件想细看的作品。"
+      "notes": "先读当期展览说明，再挑几件想细看的作品。",
+      "observe": "先读当期展览说明，再挑想细看的作品。轮换展不同于常设馆藏，可以在到访前先看当天展的是哪位艺术家、用什么媒材。",
+      "dayPlan": "户外景点之间，可把社区设施内的美术展厅作为短停。想接着了解德兰赫勒当地故事，再去附近的荒地历史中心。"
     },
-    "minutes": "20–45"
+    "minutes": "20–45",
+    "dayPlanSlug": "badlands-historical-centre"
   }
 ]
