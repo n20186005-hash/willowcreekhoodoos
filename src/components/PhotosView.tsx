@@ -5,6 +5,7 @@ import Gallery from './Gallery';
 import Footer from './Footer';
 import Header from './Header';
 import NearbyLink from './NearbyLink';
+import GuideDetails from './GuideDetails';
 
 export default function PhotosView() {
   const t = useTranslations('photos');
@@ -39,6 +40,9 @@ export default function PhotosView() {
         </div>
 
         <Gallery />
+        <div className="mx-auto max-w-3xl px-4 sm:px-6">
+          <GuideDetails guide="photos" locale={locale} />
+        </div>
         <NearbyLink locale={locale} />
       </main>
       <Footer />

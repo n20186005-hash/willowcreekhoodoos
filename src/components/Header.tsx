@@ -18,6 +18,8 @@ export default function Header({ interior = false }: { interior?: boolean }) {
   const locale = useLocale();
   const solid = interior || scrolled;
   const logoHref = `/${locale}`;
+  const nearbyHref = `${logoHref}/nearby`;
+  const navColor = { color: solid ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' };
 
   return (
     <header
@@ -39,11 +41,14 @@ export default function Header({ interior = false }: { interior?: boolean }) {
               key={section}
               href={`${logoHref}#${section}`}
               className="text-sm font-medium transition-colors"
-              style={{ color: solid ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
+              style={navColor}
             >
               {t(section)}
             </a>
           ))}
+          <a href={nearbyHref} className="whitespace-nowrap text-sm font-medium" style={navColor}>
+            {t('nearby')}
+          </a>
         </nav>
 
         <div className="flex items-center gap-2">
@@ -51,6 +56,10 @@ export default function Header({ interior = false }: { interior?: boolean }) {
           <LanguageToggle />
         </div>
       </div>
+      <nav className="flex h-8 items-center justify-center gap-6 px-4 text-sm font-medium md:hidden" style={navColor}>
+        <a href={`${logoHref}#map`}>{t('map')}</a>
+        <a href={nearbyHref}>{t('nearby')}</a>
+      </nav>
     </header>
   );
 }

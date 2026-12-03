@@ -4,10 +4,11 @@ import { useTranslations, useLocale, useMessages } from 'next-intl';
 import Footer from './Footer';
 import Header from './Header';
 import NearbyLink from './NearbyLink';
+import GuideDetails from './GuideDetails';
 import { ATTRACTION, PARKING_POLICY_URL } from '@/lib/seo';
 import { places } from '@/lib/nearby';
 
-export default function TopicPage({ namespace }: { namespace: string }) {
+export default function TopicPage({ namespace }: { namespace: "drumhellerDayTrip" | "foodAndServices" | "parkingAndDirections" | "hoodoosTrailGuide" | "thingsToDoInDrumheller" }) {
   const t = useTranslations(namespace);
   const ht = useTranslations('header');
   const locale = useLocale();
@@ -91,6 +92,7 @@ export default function TopicPage({ namespace }: { namespace: string }) {
             </ul>
           </section>
         )}
+        <GuideDetails guide={namespace} locale={locale} />
         <NearbyLink locale={locale} />
       </main>
       <Footer />
