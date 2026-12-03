@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { nearbyAlternates, places } from '@/lib/nearby';
 import { SITE_ORIGIN } from '@/lib/seo';
 
 // Keep in sync with src/components/Gallery.tsx (photoCount = 15)
@@ -35,6 +36,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       images: galleryImages,
     },
+    ...['en', 'zh'].flatMap((locale) => [
+      { url: nearbyAlternates(locale).canonical, alternates: { languages: nearbyAlternates(locale).languages } },
+      ...places.map((place) => {
+        const { canonical, languages } = nearbyAlternates(locale, place.slug);
+        return {
+          url: canonical,
+          alternates: { languages },
+          ...(place.image ? { images: [`${SITE_ORIGIN}${place.image}`] } : {}),
+        };
+      }),
+    ]),
     ...contentPages.flatMap((page): MetadataRoute.Sitemap => [
       {
         url: `${SITE_ORIGIN}/en/${page}`,

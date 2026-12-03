@@ -3,6 +3,8 @@
 import { useTranslations, useLocale } from 'next-intl';
 import Gallery from './Gallery';
 import Footer from './Footer';
+import Header from './Header';
+import NearbyLink from './NearbyLink';
 
 export default function PhotosView() {
   const t = useTranslations('photos');
@@ -12,7 +14,8 @@ export default function PhotosView() {
 
   return (
     <div className="min-h-screen flex flex-col" style={{ background: 'var(--bg-primary)' }}>
-      <div className="flex-1">
+      <Header interior />
+      <main className="flex-1">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-24 pb-8">
           <a
             href={homeHref}
@@ -36,7 +39,8 @@ export default function PhotosView() {
         </div>
 
         <Gallery />
-      </div>
+        <NearbyLink locale={locale} />
+      </main>
       <Footer />
     </div>
   );
