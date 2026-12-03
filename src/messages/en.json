@@ -525,7 +525,7 @@
       "description": "Plan the classic Drumheller day trip: pair the Royal Tyrrell Museum of Palaeontology with a short hike to Willow Creek Hoodoos, with route, timing, family and photography tips."
     },
     "pageTitle": "Drumheller Day Trip: Royal Tyrrell Museum + Willow Creek Hoodoos",
-    "standfirst": "The two essential stops on most Drumheller itineraries are the Royal Tyrrell Museum of Palaeontology and the Willow Creek Hoodoos: one indoors, one outdoors, roughly 15-20 minutes apart by car. This page lays out how to combine them for a half-day or full-day trip, written as a neutral orientation guide.",
+    "standfirst": "Book a fossil-gallery visit at the Royal Tyrrell Museum and leave time to walk among the Willow Creek Hoodoos. You can combine both in one day, with a meal and supply stop in town.",
     "sections": [
       {
         "heading": "Suggested order: morning museum, late-afternoon hoodoos (or the reverse)",
@@ -537,14 +537,14 @@
       {
         "heading": "What to budget for each stop",
         "paragraphs": [
-          "Royal Tyrrell Museum: most visitors spend 2-3 hours indoors (the galleries plus the Fossil Preparation Lab viewing area). Admission is ticketed and, during summer and school breaks, booking ahead on the museum's official website is recommended. We do not publish prices here because they change seasonally - always confirm on the official site.",
+          "Allow two to three hours for the galleries and fossil preparation area. Reserve a timed museum ticket for your chosen date. Adult admission is CAD 25.",
           "Willow Creek Hoodoos: the open-air site is free and accessible year-round. Allow 30-60 minutes to walk the trail and viewpoints, or longer for photography. Paid parking applies at the Hoodoos lot during the visitor season — confirm current rates on the Town of Drumheller parking page."
         ]
       },
       {
         "heading": "Doing it with kids",
         "paragraphs": [
-          "The museum's dinosaur galleries are a natural draw for children, and the hoodoos offer plenty of space to stretch legs safely on the marked trail. Keep children close at viewpoints near soft cliff edges, carry water and sun protection in summer, and plan bathroom stops in town - there are no washroom buildings directly at the hoodoos site."
+          "After Dinosaur Hall, take a town break for water and restrooms before the outdoor stop. Keep children close on the gravel paths and steps, especially near eroded edges."
         ]
       },
       {
@@ -558,10 +558,10 @@
   "foodAndServices": {
     "meta": {
       "title": "Food, Groceries & Services Near Willow Creek Hoodoos, Drumheller",
-      "description": "Neutral guide to eating and services around Willow Creek Hoodoos and Drumheller by neighbourhood and type: no endorsements or rankings, just what to expect, where to find it, and seasonal planning tips."
+      "description": "Plan meals, groceries, fuel and a picnic supply stop around Drumheller, Rosedale and East Coulee before exploring the Hoodoos."
     },
     "pageTitle": "Food, Groceries & Services Near Willow Creek Hoodoos",
-    "standfirst": "This page is an objective orientation guide to food, groceries and practical services around Willow Creek Hoodoos and Drumheller. Following the editorial policy of this site, we list categories and neighbourhoods only and do not recommend or rank any individual business. Opening hours change seasonally, so always confirm details directly before you set out.",
+    "standfirst": "Use downtown Drumheller for a meal, groceries and fuel. For a day on Highway 10, plan your supply stop before leaving for Rosedale, the Hoodoos and East Coulee.",
     "sections": [
       {
         "heading": "By neighbourhood",
@@ -569,7 +569,7 @@
           "Drumheller town centre: the main street and bridge-end area hold the largest cluster of restaurants, cafés, fast-food and grocery options, roughly 10-15 minutes by car from the hoodoos site.",
           "Rosedale and the Willow Creek coulee side: the closest options to the site itself are few but practical - mostly convenience and quick-service choices near the highway approach to Coulee Way.",
           "The Dinosaur Trail / Highway 9 corridor: a mix of roadside services and family-style dining spaced along the drive between Drumheller and the valley's other attractions.",
-          "East Coulee and beyond: heading south-east on Highway 838, expect a small-community scale of services rather than a full commercial strip."
+          "Take Highway 10 east to East Coulee. Pair a village meal stop with the Willow Tea Room’s published museum hours."
         ]
       },
       {
@@ -579,7 +579,7 @@
           "Quick service and takeaway: fast-food and drive-thru options concentrate in town and along the main highway approaches.",
           "Cafés, bakeries and ice cream: available mainly in the town centre; summer is the busy season.",
           "Groceries and convenience: full supermarkets are in town; convenience stores and gas-station shops are the practical option closer to the coulee area.",
-          "Picnic supplies: if you plan a picnic at the hoodoos, note there are no food vendors directly at the site - buy water and snacks before you arrive."
+          "Pick up drinking water and snacks before heading out. Keep meals or longer picnic stops at designated visitor areas."
         ]
       },
       {
@@ -632,7 +632,7 @@
   "hoodoosTrailGuide": {
     "meta": {
       "title": "Willow Creek Hoodoos Trail Guide (Drumheller)",
-      "description": "The Willow Creek Hoodoos trail: length, difficulty, viewpoints, the best time to walk, and what to see along the interpretive loop near Drumheller."
+      "description": "Walk the designated Willow Creek Hoodoos paths from Coulee Way, with advice on footing, viewpoints, photography and daylight."
     },
     "pageTitle": "Willow Creek Hoodoos Trail Guide",
     "standfirst": "Everything you need to know about walking the Willow Creek Hoodoos trail — distance, surface, viewpoints and the best light for photography.",
@@ -640,7 +640,7 @@
       {
         "heading": "Trail at a glance",
         "paragraphs": [
-          "The Willow Creek Hoodoos walk is a short, family-friendly loop of roughly 1-2 kilometres. Plan about 60-90 minutes to walk the trail, photograph the hoodoos and read the interpretive signs.",
+          "Allow 30–60 minutes for the signed public viewpoints, and extra time for photographs and the interpretation boards. Start and finish at the Coulee Way lot.",
           "The surface is uneven, loose gravel with a few steps near the viewpoint. It is not step-free, so wear sturdy footwear and take care with children and strollers."
         ]
       },
@@ -673,13 +673,13 @@
       "description": "Beyond the Hoodoos: the Royal Tyrrell Museum, Hoodoo Trail, Horseshoe Canyon, Atlas Coal Mine and family activities in Drumheller, Alberta."
     },
     "pageTitle": "Things to Do in Drumheller",
-    "standfirst": "A neutral orientation guide to the top things to do around Drumheller, paired with your visit to Willow Creek Hoodoos.",
+    "standfirst": "Choose a part of the valley first. Combine fossil galleries in the northwest, mining and sandstone on Highway 10, or a short downtown walk around the dinosaur plaza.",
     "sections": [
       {
         "heading": "Royal Tyrrell Museum of Palaeontology",
         "paragraphs": [
           "The Royal Tyrrell Museum is one of the world's premier palaeontology museums, about 15-20 minutes from the Hoodoos. Most visitors spend 2-3 hours indoors among dinosaur skeletons and the fossil preparation lab.",
-          "Admission is ticketed and, in summer and school breaks, booking ahead on the museum's official website is recommended. We do not publish prices because they change seasonally — confirm on the official site."
+          "The museum uses timed tickets. Adult admission is CAD 25. Leave extra time for Dinosaur Hall and the fossil preparation displays."
         ]
       },
       {
@@ -706,8 +706,8 @@
       {
         "heading": "Family & rainy-day options",
         "paragraphs": [
-          "On hot or wet days, lean on indoor stops: the Royal Tyrrell Museum, the Drumheller Museum and the town's dinosaur-themed street decor keep kids engaged.",
-          "Drumheller town centre (10-15 minutes away) has restaurants, cafés, grocery stores, fuel and lodging by type — see our food & services guide for a neutral overview."
+          "For a hot or wet afternoon, choose a museum or public swim session. Save the downtown dinosaur sculptures for a dry part of the day.",
+          "Central Drumheller is the best place to group restaurant, grocery, fuel and lodging stops. Fit them in between the northwest museum route and the Highway 10 stops."
         ]
       }
     ]
@@ -715,10 +715,10 @@
   "photos": {
     "meta": {
       "title": "Willow Creek Hoodoos Photos & Viewpoints (Drumheller)",
-      "description": "Real photos of Willow Creek Hoodoos near Drumheller: the main viewpoint, rock-cap details, the interpretive trail, sunrise and sunset, and the Badlands panorama."
+      "description": "View photos of the Willow Creek Hoodoos, sandstone layers and public pathways, with a practical photography sequence."
     },
     "pageTitle": "Willow Creek Hoodoos Photos & Viewpoints",
-    "standfirst": "A gallery of Willow Creek Hoodoos from different angles and times of day — the main viewpoint, rock layers, the trail, and golden-hour light over the Badlands."
+    "standfirst": "Start with the sandstone cluster and valley setting, then look more closely at the caprock, pillars and paths shown in the gallery."
   },
   "footer": {
     "rights": "© 2026 Willow Creek Hoodoos Independent Tourism Research Association · All rights reserved.",

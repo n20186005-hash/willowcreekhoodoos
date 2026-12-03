@@ -1,0 +1,428 @@
+{
+  "drumhellerDayTrip": {
+    "image": "/nearby/royal-tyrrell-museum.jpg",
+    "en": {
+      "alt": "Royal Tyrrell Museum fossil gallery",
+      "advice": "Choose the museum entry time first. Leave a separate daylight window for the Hoodoos.",
+      "location": "1500 North Dinosaur Trail for the museum; Coulee Way off Highway 10 for the Hoodoos.",
+      "access": "Timed museum admission. The outdoor stop is free to visit, with seasonal parking fees at the Hoodoos lot.",
+      "duration": "Museum for 2–3 hours, then allow 30–60 minutes for the outdoor stop.",
+      "route": [
+        "Start at the museum’s timed entry. Visit Dinosaur Hall and the preparation displays.",
+        "Stop in Drumheller for lunch, water and a restroom break.",
+        "Follow Highway 10 to Coulee Way and use the marked Hoodoos paths."
+      ],
+      "faq": [
+        [
+          "Should we book both stops?",
+          "Book the museum time. At the Hoodoos, use the signed lot and follow its seasonal payment instructions."
+        ],
+        [
+          "Can we do the Hoodoos first?",
+          "Yes. Visit early in daylight and leave enough driving time before the museum ticket slot."
+        ],
+        [
+          "Where should we fit lunch?",
+          "Use central Drumheller between the northwestern museum and southeastern Hoodoos."
+        ],
+        [
+          "Which stop works in rain?",
+          "Give the indoor museum priority and keep the Hoodoos for a dry daylight window."
+        ],
+        [
+          "Is the walk a good place to take a stroller?",
+          "The terrain includes uneven gravel and steps. A carrier is more practical for the section beyond the main path."
+        ]
+      ]
+    },
+    "zh": {
+      "alt": "皇家泰瑞尔古生物博物馆展厅",
+      "advice": "先定博物馆入场时段，再单独给石柱群留出一段白天时间。",
+      "location": "博物馆在北恐龙公路 1500 号，石柱群从 10 号公路转入 Coulee Way。",
+      "access": "博物馆按时段售票。石柱群可免费参观，停车场在收费季另收费。",
+      "duration": "博物馆安排 2 至 3 小时，石柱群另外留 30 至 60 分钟。",
+      "route": [
+        "按预约时段入馆，先看恐龙大厅与化石清修展。",
+        "回德兰赫勒镇中心午餐、补水并上洗手间。",
+        "沿 10 号公路到 Coulee Way，走有标识的石柱群步道。"
+      ],
+      "faq": [
+        [
+          "两站都要预约吗？",
+          "先约博物馆时段。石柱群到场使用有标识的停车区，收费季按现场流程缴费。"
+        ],
+        [
+          "可以先去石柱群吗？",
+          "可以。安排在白天较早时段，并为之后的博物馆入场留足车程。"
+        ],
+        [
+          "午餐排在哪里？",
+          "从西北侧的博物馆去东南侧石柱群时，可在德兰赫勒镇中心用餐。"
+        ],
+        [
+          "下雨去哪一站？",
+          "优先逛室内博物馆，把石柱群留在白天干燥的时段。"
+        ],
+        [
+          "石柱群适合推婴儿车吗？",
+          "部分路面有碎石和台阶。过主路径后，抱婴背带更方便。"
+        ]
+      ]
+    }
+  },
+  "foodAndServices": {
+    "image": "/gallery/willow-creek-hoodoos-1.jpg",
+    "en": {
+      "alt": "Willow Creek Hoodoos in the Drumheller Valley",
+      "advice": "Buy water and snacks in Drumheller first, then make the shorter Highway 10 drive to the outdoor stops.",
+      "location": "Central Drumheller for groceries, fuel and meals; Highway 10 via Rosedale for travel to the Hoodoos and East Coulee.",
+      "access": "Schedule your meal in town before making a short stop at the Hoodoos. Carry water with you on the marked paths.",
+      "duration": "Allow a separate town stop before the outdoor itinerary.",
+      "route": [
+        "Pick up drinks, snacks and fuel in town.",
+        "Take Highway 10 through Rosedale to the signed Hoodoos lot.",
+        "Return to town for dinner, or schedule the East Coulee tea room around its museum hours."
+      ],
+      "faq": [
+        [
+          "Where should I buy drinking water?",
+          "Use a grocery or convenience stop in Drumheller before continuing to Highway 10."
+        ],
+        [
+          "Can we combine lunch with the school museum?",
+          "The museum lists the Willow Tea Room alongside its visiting hours. Check the museum timetable for that day."
+        ],
+        [
+          "Where should families plan a restroom break?",
+          "Use a town stop before the outdoor visit so children can take a break before reaching the trail."
+        ],
+        [
+          "Where should I plan fuel for the eastern valley?",
+          "Start from Drumheller with enough fuel for the return drive via Highway 10."
+        ],
+        [
+          "Can we eat late after a full day out?",
+          "Plan the evening meal around the restaurant’s posted hours before leaving town for the eastern valley."
+        ]
+      ]
+    },
+    "zh": {
+      "alt": "德兰赫勒河谷的柳溪石柱群",
+      "advice": "先在德兰赫勒买水和零食，再沿 10 号公路去户外景点。",
+      "location": "食品、燃油和正餐集中安排在德兰赫勒镇中心，从 10 号公路经罗斯代尔去石柱群和东库利。",
+      "access": "先在镇中心安排用餐，再去石柱群短停。走指定步道时随身带水。",
+      "duration": "在户外行程开始前留一段镇中心补给时间。",
+      "route": [
+        "先在镇中心准备饮品、零食并加油。",
+        "沿 10 号公路经罗斯代尔驶入石柱群停车区。",
+        "晚餐可回镇上，东库利茶室则按博物馆开放时段安排。"
+      ],
+      "faq": [
+        [
+          "在哪里买饮用水方便？",
+          "在德兰赫勒的超市或便利店先买，再上 10 号公路。"
+        ],
+        [
+          "可以在学校博物馆附近用午餐吗？",
+          "东库利学校博物馆公布了柳溪茶室时段，出发前可对照当天馆方日历。"
+        ],
+        [
+          "亲子行程在哪里安排洗手间？",
+          "去步道前在镇上安排一站，让孩子先休息和上洗手间。"
+        ],
+        [
+          "去河谷东边之前在哪加油？",
+          "在德兰赫勒备足往返 10 号公路所需燃油，再离镇。"
+        ],
+        [
+          "玩一整天后可以晚点吃饭吗？",
+          "往河谷东段出发前，先按餐馆当天公布的时段安排晚餐。"
+        ]
+      ]
+    }
+  },
+  "parkingAndDirections": {
+    "image": "/gallery/willow-creek-hoodoos-1.jpg",
+    "en": {
+      "alt": "Willow Creek Hoodoos near the Coulee Way visitor area",
+      "advice": "Navigate to the Coulee Way visitor lot and follow the signs from Highway 10.",
+      "location": "Coulee Way off Alberta Highway 10, east of central Drumheller.",
+      "access": "Use the Town of Drumheller parking programme for fee dates, hours and payment.",
+      "duration": "Allow about 10–15 minutes by car from downtown, plus time to park and get onto the path.",
+      "route": [
+        "From Drumheller, follow Highway 10 east through Rosedale.",
+        "Turn into the signed visitor lot on Coulee Way.",
+        "Follow the lot signs for payment where required and start on the marked pedestrian path."
+      ],
+      "faq": [
+        [
+          "Which map pin should I choose?",
+          "Use the Willow Creek Hoodoos pin at Coulee Way, rather than using the entire Highway 10 scenic route as a destination."
+        ],
+        [
+          "Is the lot beside the trail?",
+          "Yes. Look for the marked pedestrian start at the visitor lot."
+        ],
+        [
+          "Can I use the same parking plan at the museum?",
+          "The museum provides free parking at its own lot. The Hoodoos lot follows the town’s seasonal parking system."
+        ],
+        [
+          "Where should an RV stop first?",
+          "Use the marked entry and follow the vehicle-space signs. Keep the access lane clear while the group unloads."
+        ],
+        [
+          "What should I load before driving out?",
+          "Save the destination and town parking page so you can find both at the lot."
+        ]
+      ]
+    },
+    "zh": {
+      "alt": "Coulee Way 游览区附近的柳溪石柱群",
+      "advice": "导航到 Coulee Way 访客停车区，从 10 号公路按标识转入。",
+      "location": "德兰赫勒镇中心以东，艾伯塔 10 号公路旁的 Coulee Way。",
+      "access": "收费日期、缴费时段及方式见德兰赫勒镇政府停车安排。",
+      "duration": "从镇中心开车约 10 至 15 分钟，另留停车和步行进场时间。",
+      "route": [
+        "从德兰赫勒沿 10 号公路向东经过罗斯代尔。",
+        "按标识转入 Coulee Way 访客停车区。",
+        "按停车区标识完成缴费，再走有标识的步行路线。"
+      ],
+      "faq": [
+        [
+          "导航应该选哪个点？",
+          "选 Coulee Way 的柳溪石柱群地点，避免把整条 10 号公路风景线设为目的地。"
+        ],
+        [
+          "停车场离步道近吗？",
+          "在停车区找有标识的步道起点即可。"
+        ],
+        [
+          "博物馆停车规则一样吗？",
+          "博物馆有自己的免费停车场，石柱群停车区则按镇政府季节性收费政策执行。"
+        ],
+        [
+          "房车到场先怎么停？",
+          "从标示入口进场，按车型车位标识停放。下客时让出进场车道。"
+        ],
+        [
+          "出发前先保存什么？",
+          "先保存景点导航和镇政府停车页面，到停车区后能直接查看。"
+        ]
+      ]
+    }
+  },
+  "hoodoosTrailGuide": {
+    "image": "/gallery/willow-creek-hoodoos-2.jpg",
+    "en": {
+      "alt": "Sandstone caprock at Willow Creek Hoodoos",
+      "advice": "Walk from the Coulee Way lot to the signed public viewpoints. Let footing and weather determine how far you go.",
+      "location": "Marked paths from the Coulee Way visitor lot; expect gravel and sections with steps.",
+      "access": "Outdoor visit without an entrance ticket; the lot follows the town’s parking policy.",
+      "duration": "Set aside 30–60 minutes for the main viewpoints, with extra time for photography and signs.",
+      "route": [
+        "Start at the signed path and pause at the interpretation boards.",
+        "At the viewing area, compare the darker caprock with the softer pillar below it.",
+        "Turn back on the marked route. Stay off the eroded banks and rock formations."
+      ],
+      "faq": [
+        [
+          "Can we see the pillars without extending the walk?",
+          "Yes. Go to the main public viewing area, then use the same route back to the lot."
+        ],
+        [
+          "Are the paths paved the whole way?",
+          "Expect gravel and steps as you move beyond the access area. Pick your turnaround point based on the group’s footing."
+        ],
+        [
+          "Which details show how the pillars formed?",
+          "Look for the harder cap and the narrower column below. Compare the layers across several formations."
+        ],
+        [
+          "What should I do after rain or snow?",
+          "Stop where the signed path remains stable and turn back at slippery gravel or ice."
+        ],
+        [
+          "Can children climb the rock formations?",
+          "Keep children on the designated paths. Use the viewpoint to show the caprock without touching the pillars."
+        ]
+      ]
+    },
+    "zh": {
+      "alt": "柳溪石柱群的砂岩岩帽",
+      "advice": "从 Coulee Way 停车区走到有标识的公共观景点，根据脚下路况和天气安排走多远。",
+      "location": "从 Coulee Way 停车区进入标示步道，路面包括碎石及有台阶的区段。",
+      "access": "户外参观无需门票，停车按镇政府政策办理。",
+      "duration": "主要观景点留 30 至 60 分钟，拍照和读解说牌可多留时间。",
+      "route": [
+        "走标示步道起点，先看解说牌。",
+        "到观景区后对照颜色较深的岩帽和下方较软的石柱。",
+        "原路沿标示路径返回，避开受侵蚀的斜坡和石柱。"
+      ],
+      "faq": [
+        [
+          "不走远能看见石柱吗？",
+          "可以，走到主要公共观景区后就能原路返回停车场。"
+        ],
+        [
+          "一路都有铺装吗？",
+          "过入口区后会遇到碎石和台阶，根据同行者步行能力选折返点。"
+        ],
+        [
+          "怎么看出石柱是怎么形成的？",
+          "先看较硬的岩帽和下方较细的柱身，再比较不同石柱露出的岩层。"
+        ],
+        [
+          "雨雪后怎么走？",
+          "只走踏面稳定的标示路径，遇到湿滑碎石或结冰处及时折返。"
+        ],
+        [
+          "孩子能爬石柱吗？",
+          "带孩子留在指定步道，在观景点观察岩帽，避免接触柱身。"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "image": "/gallery/willow-creek-hoodoos-2.jpg",
+    "en": {
+      "alt": "Rock cap and sandstone layers at Willow Creek Hoodoos",
+      "advice": "Start with a wide frame from the public viewing area, then switch to a longer focal length for individual caps.",
+      "location": "Coulee Way visitor area, with photography from marked paths and viewpoints.",
+      "access": "Use the marked public routes. Parking follows the Town of Drumheller’s published rules.",
+      "duration": "Allow 30–60 minutes to work from more than one viewpoint.",
+      "route": [
+        "Use the main viewing area to frame the whole rock cluster against the valley.",
+        "At a signed stop, go tighter to show the caprock and pillar, keeping the base in frame.",
+        "On the return path, look for a side angle that shows the bands in the sandstone."
+      ],
+      "faq": [
+        [
+          "Where can I get a group photo?",
+          "Choose a wider area of the marked path and leave room for people to pass."
+        ],
+        [
+          "Which lens is useful from the viewing area?",
+          "Use a wide angle for the cluster and a longer lens for details on distant caps."
+        ],
+        [
+          "What if the sunlight is harsh?",
+          "Frame from the shaded side where the path allows, or focus on the contrast between rock caps and pillars."
+        ],
+        [
+          "Do I need to leave the path to photograph the caps?",
+          "No. Use a longer lens and stay inside the designated visitor area."
+        ],
+        [
+          "When is it easiest to see the rock texture?",
+          "Use low side light during daylight to accentuate the edges and layers, and allow time to return before dark."
+        ]
+      ]
+    },
+    "zh": {
+      "alt": "柳溪石柱群的岩帽与砂岩层",
+      "advice": "先在公共观景区拍全景，再用较长焦距拍单个岩帽。",
+      "location": "Coulee Way 游览区，从标示步道及观景点取景。",
+      "access": "沿标示的公共线路走，停车按德兰赫勒镇政府公布的规定办理。",
+      "duration": "给多个公共观景角度预留 30 至 60 分钟。",
+      "route": [
+        "先在主观景区拍石柱群和河谷背景。",
+        "到标示的停留位置用较近的画幅拍岩帽与柱身，把柱脚留在画面中。",
+        "沿返回路径找能带出砂岩条带的侧面角度。"
+      ],
+      "faq": [
+        [
+          "哪里适合拍合照？",
+          "选标示步道较宽处，给经过的游客留出通行空间。"
+        ],
+        [
+          "观景台适合用什么焦段？",
+          "拍成片石柱用广角，取远处岩帽细节用较长焦距。"
+        ],
+        [
+          "阳光很强怎么办？",
+          "在路径允许的情况下从阴影一侧取景，或利用岩帽和柱身的明暗对比。"
+        ],
+        [
+          "拍岩帽需要离开步道吗？",
+          "在指定游览区用较长焦距取景即可。"
+        ],
+        [
+          "什么时候更容易拍出岩层纹理？",
+          "白天用低角度侧光凸显轮廓与岩层，留足天黑前返回的时间。"
+        ]
+      ]
+    }
+  },
+  "thingsToDoInDrumheller": {
+    "image": "/nearby/horseshoe-canyon.jpg",
+    "en": {
+      "alt": "Eroded slopes at Horseshoe Canyon",
+      "advice": "Build the day around one area so you have time at each stop. Use downtown for a short family outing, the northwestern route for fossils, or Highway 10 for mining history.",
+      "location": "Downtown Drumheller, Highway 838 northwest to the museum, Highway 10 east to the Hoodoos and East Coulee, and Highway 9 for Horseshoe Canyon.",
+      "access": "Book timed or seasonal attractions individually. The directory lists the opening programmes and charges for each stop.",
+      "duration": "Choose a half day for one cluster or reserve a full day for two areas with a meal break.",
+      "route": [
+        "Choose one anchor stop, such as Royal Tyrrell Museum or Atlas Coal Mine.",
+        "Add a nearby stop from the same area and check if it has its own closing time.",
+        "Leave the town-centre stop for supplies or dinner, depending on the direction you drive."
+      ],
+      "faq": [
+        [
+          "Which canyon is on the road to Calgary?",
+          "Horseshoe Canyon is the signed stop off Highway 9. Check the county’s seasonal opening before turning off."
+        ],
+        [
+          "Which stops tell the mining story?",
+          "Pair Atlas Coal Mine with East Coulee School Museum to see industrial equipment and everyday mining-community life."
+        ],
+        [
+          "How should we spend a short visit with young children?",
+          "Use the downtown dinosaur plaza as the anchor, with the nearby spray park in its operating season."
+        ],
+        [
+          "What can we do indoors on a hot afternoon?",
+          "Choose the Royal Tyrrell Museum or an Aquaplex public swim session, and check its time before arrival."
+        ],
+        [
+          "What works well with the Hoodoos on one drive?",
+          "Continue east on Highway 10 for the East Coulee School Museum or the Atlas Coal Mine, depending on your interests and ticket times."
+        ]
+      ]
+    },
+    "zh": {
+      "alt": "马蹄峡谷受侵蚀的坡面",
+      "advice": "以一个片区为主，给每站留出时间。亲子短游可选镇中心，想看化石走西北段，想看煤矿史走 10 号公路。",
+      "location": "镇中心适合步行，西北走 838 号公路去博物馆，向东沿 10 号公路去石柱群和东库利，马蹄峡谷从 9 号公路进入。",
+      "access": "有入场时段或季节安排的场馆分开预约，各景点详情页列有对应的开放和收费信息。",
+      "duration": "半天选一个片区，全天可串两个片区并留午餐时间。",
+      "route": [
+        "先定主站，例如皇家泰瑞尔古生物博物馆或阿特拉斯煤矿。",
+        "在同一片区加一个顺路景点，核对是否有独立闭馆时间。",
+        "按来回方向，将镇中心安排在补给或晚餐时段。"
+      ],
+      "faq": [
+        [
+          "去卡尔加里沿途是哪个峡谷？",
+          "马蹄峡谷入口在 9 号公路旁，转入前先看县政府的季节开放公告。"
+        ],
+        [
+          "哪些地方能了解煤矿历史？",
+          "阿特拉斯煤矿看设备与生产，东库利学校博物馆看矿区家庭和学校生活。"
+        ],
+        [
+          "带幼童只有短时间怎么排？",
+          "以镇中心巨型恐龙广场为主，喷水公园开放时可顺路玩水。"
+        ],
+        [
+          "下午太热可以去哪里？",
+          "可选皇家泰瑞尔古生物博物馆或游泳中心的公众场次，出发前先对好时间。"
+        ],
+        [
+          "石柱群同一路线还能加什么？",
+          "沿 10 号公路继续向东，可按兴趣和票务时间选择东库利学校博物馆或阿特拉斯煤矿。"
+        ]
+      ]
+    }
+  }
+}
