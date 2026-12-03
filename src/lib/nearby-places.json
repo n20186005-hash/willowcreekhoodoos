@@ -10,7 +10,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Atlas Coal Mine National Historic Site",
-      "summary": "Start at the mine yard and look up at the wooden tipple, where coal was sorted and loaded.",
+      "summary": "In the mine yard, look up at the wooden tipple standing above the tracks.",
       "about": "Start at the mine yard and look up at the wooden tipple, where coal was sorted and loaded. Choose a guided tour for a closer look at the machinery or mine workings.",
       "operator": "Atlas Coal Mine Historical Society",
       "transport": "Take Highway 10 east past the Hoodoos, then follow the mine signs across the river.",
@@ -49,7 +49,7 @@
     },
     "zh": {
       "name": "阿特拉斯煤矿国家历史遗址",
-      "summary": "从矿场院子抬头看用于分拣和装载煤炭的木制选煤塔，再按兴趣选矿机或矿道导览。",
+      "summary": "站进矿场院落，抬头就是架在轨道上方的木造选煤塔。",
       "about": "从矿场院子抬头看用于分拣和装载煤炭的木制选煤塔，再按兴趣选矿机或矿道导览。",
       "operator": "阿特拉斯煤矿历史协会",
       "transport": "沿 10 号公路向东经过石柱群，按煤矿标识过河。",
@@ -100,7 +100,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Badlands Amphitheatre",
-      "summary": "Visit on a performance day to see how the coulee walls frame the outdoor stage.",
+      "summary": "Take your seat before dark, when the coulee walls behind the stage are still in full view.",
       "about": "Visit on a performance day to see how the coulee walls frame the outdoor stage. The venue hosts concerts, theatre and the Badlands Passion Play.",
       "operator": "Badlands Amphitheatre",
       "transport": "Approach from 17 Street SW and follow event parking signs.",
@@ -139,7 +139,7 @@
     },
     "zh": {
       "name": "荒地露天剧场",
-      "summary": "演出日到场，看沟谷岩壁如何围出露天舞台。",
+      "summary": "天还亮着时走上看台，舞台后面的沟谷岩壁一眼就能看见。",
       "about": "演出日到场，看沟谷岩壁如何围出露天舞台。剧场举办音乐会、戏剧和《荒地受难剧》。",
       "operator": "荒地露天剧场运营方",
       "transport": "从西南 17 街进场，按演出当天的停车标识走。",
@@ -190,7 +190,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Badlands Historical Centre",
-      "summary": "This downtown museum dates to the 1950s.",
+      "summary": "Step in from downtown Drumheller to see how people in the old town lived.",
       "about": "This downtown museum dates to the 1950s. Start here for the story of the town itself, then walk downtown to see the streets that grew around the valley’s mining economy.",
       "operator": "Badlands Historical Centre",
       "transport": "Walk to 1 Street East from the downtown retail blocks.",
@@ -229,7 +229,7 @@
     },
     "zh": {
       "name": "荒地历史中心",
-      "summary": "这座市中心博物馆创立于 1950 年代。",
+      "summary": "逛德兰赫勒老街时，进这间博物馆看看当年镇上的人怎样生活。",
       "about": "这座市中心博物馆创立于 1950 年代。先了解小镇的来历，再步行看因谷地采煤业发展起来的街区。",
       "operator": "荒地历史中心",
       "transport": "从市中心商业街步行到东 1 街。",
@@ -280,7 +280,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Barney’s Adventure Park",
-      "summary": "The park splits its outdoor play between a mining-themed boomtown, a barnyard and a dinosaur adventure area.",
+      "summary": "If the kids are ready to run, pick one place to start: Boomtown, the Barnyard or the dinosaur area.",
       "about": "The park splits its outdoor play between a mining-themed boomtown, a barnyard and a dinosaur adventure area. Pick a favourite zone first if you are visiting with younger children.",
       "operator": "Barney’s Adventure Park",
       "transport": "Use the park’s Highway 838 entrance and follow the venue signs.",
@@ -319,7 +319,7 @@
     },
     "zh": {
       "name": "巴尼冒险乐园",
-      "summary": "园区把户外活动分成矿业小镇、农场动物区和恐龙探险区。",
+      "summary": "孩子一下车就想跑？先挑矿业小镇、农场动物区或恐龙区中的一处慢慢玩。",
       "about": "园区把户外活动分成矿业小镇、农场动物区和恐龙探险区。带幼童时，先挑一个最想玩的区域。",
       "operator": "巴尼冒险乐园运营方",
       "transport": "从 838 号公路按园方标识驶入。",
@@ -370,7 +370,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Caracol Clay Studio",
-      "summary": "Visit a working pottery studio and look for differences in the textures and shapes of pieces built by hand.",
+      "summary": "Step into the East Coulee pottery studio and compare the rims and textures of two similar pieces.",
       "about": "Visit a working pottery studio and look for differences in the textures and shapes of pieces built by hand. It makes an easy addition to an East Coulee museum stop.",
       "operator": "Janet Grabner and John Dahm",
       "transport": "Turn off Highway 10 into East Coulee and follow village signs to 6 Street.",
@@ -409,7 +409,7 @@
     },
     "zh": {
       "name": "卡拉科尔陶艺工作室",
-      "summary": "走进仍在使用的陶艺工作室，比较手工捏塑器物的纹理和形状。",
+      "summary": "走进东库利的陶艺工作室，挑两件形状相近的器物看看手工口沿和纹理。",
       "about": "走进仍在使用的陶艺工作室，比较手工捏塑器物的纹理和形状。从东库利学校博物馆出来后可顺路到访。",
       "operator": "珍妮特·格拉布纳与约翰·达姆",
       "transport": "从 10 号公路转入东库利，沿村内标识到 6 街。",
@@ -460,7 +460,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Dorothy",
-      "summary": "Walk the public streets to see the prairie churches and the grain elevator.",
+      "summary": "Walk the village street to see low church buildings and the tall grain elevator against the same stretch of prairie.",
       "about": "Walk the public streets to see the prairie churches and the grain elevator. Keep the elevator and old shop as exterior stops and respect residents’ property.",
       "operator": "Special Areas Board (hamlet jurisdiction)",
       "transport": "Continue east past East Coulee and navigate to the hamlet of Dorothy, Alberta.",
@@ -499,7 +499,7 @@
     },
     "zh": {
       "name": "多萝西村",
-      "summary": "沿公共街道看草原教堂与谷物升降塔。",
+      "summary": "沿村街走，低矮的教堂和高耸的谷物升降塔就在同一片草原背景里。",
       "about": "沿公共街道看草原教堂与谷物升降塔。谷物升降塔和旧商店只看外观，留意居民地界。",
       "operator": "艾伯塔特别区域管理委员会（村域行政管辖）",
       "transport": "经过东库利继续向东，导航到艾伯塔省多萝西村。",
@@ -551,7 +551,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Drumheller Aquaplex",
-      "summary": "Use the Aquaplex for a swim or family splash break between outdoor stops.",
+      "summary": "After a walk by the downtown riverfront, a public swim makes an easy indoor break.",
       "about": "Use the Aquaplex for a swim or family splash break between outdoor stops. Pick a session from the pool schedule to suit your group.",
       "operator": "Town of Drumheller",
       "transport": "Go to Riverside Drive West on the downtown riverfront.",
@@ -590,7 +590,7 @@
     },
     "zh": {
       "name": "德兰赫勒游泳中心",
-      "summary": "在两处户外景点之间，可安排到游泳中心游泳或亲子玩水。",
+      "summary": "在镇中心河滨走累了，就选一场公众游泳，给下午留个室内休息站。",
       "about": "在两处户外景点之间，可安排到游泳中心游泳或亲子玩水。按同行者需求选择泳池时段。",
       "operator": "德兰赫勒镇政府",
       "transport": "前往市中心河滨的西河滨大道。",
@@ -641,7 +641,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "East Coulee School Museum",
-      "summary": "Step inside the former school for mining families.",
+      "summary": "Step into the former school and start with the desks to picture a school day in a mining town.",
       "about": "Step inside the former school for mining families. Use the classroom exhibits to picture the pupils’ day, then explore displays about their home lives.",
       "operator": "East Coulee School Museum",
       "transport": "From the Hoodoos take Highway 10 east and turn into East Coulee for 2 Avenue.",
@@ -680,7 +680,7 @@
     },
     "zh": {
       "name": "东库利学校博物馆",
-      "summary": "走进矿工子弟曾就读的学校，先借教室陈设了解上课情景，再看他们的家庭生活展。",
+      "summary": "推开旧校舍的门，从一排课桌开始认识当年矿工子弟的上学日。",
       "about": "走进矿工子弟曾就读的学校，先借教室陈设了解上课情景，再看他们的家庭生活展。",
       "operator": "东库利学校博物馆馆方",
       "transport": "从石柱群沿 10 号公路向东，转入东库利后到 2 大道。",
@@ -731,7 +731,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Horseshoe Canyon",
-      "summary": "Start on the rim to see the curved canyon and its bands of sediment.",
+      "summary": "At the rim, the canyon curves below you. Take in the rock bands and gullies from the lookout first.",
       "about": "Start on the rim to see the curved canyon and its bands of sediment. The lookout alone gives a wide view, so decide there whether to add a marked trail.",
       "operator": "Kneehill County",
       "transport": "Use the Highway 9 turnout and follow signs to the Kneehill County day-use entrance.",
@@ -770,7 +770,7 @@
     },
     "zh": {
       "name": "马蹄峡谷",
-      "summary": "先在峡缘看弯曲的谷地和沉积岩条带。",
+      "summary": "走到峡缘，弯成马蹄形的谷地就在脚下，先从观景台看清岩层和冲沟。",
       "about": "先在峡缘看弯曲的谷地和沉积岩条带。观景台本身视野开阔，到了再决定是否加走标示步道。",
       "operator": "尼希尔县政府",
       "transport": "从 9 号公路按指示转往尼希尔县日间游览入口。",
@@ -821,7 +821,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Horsethief Canyon",
-      "summary": "From the public lookout, follow the folds of the coulees down toward the Red Deer River.",
+      "summary": "From the lookout, follow the folds of the coulees toward the Red Deer River Valley and the layers on the far slopes.",
       "about": "From the public lookout, follow the folds of the coulees down toward the Red Deer River. Compare the dark and light rock bands across the valley.",
       "operator": "Starland County (public viewpoint contact)",
       "transport": "Follow North Dinosaur Trail and use the signed Horsethief Canyon pull-off.",
@@ -860,7 +860,7 @@
     },
     "zh": {
       "name": "盗马人峡谷",
-      "summary": "在公共观景台顺着冲沟褶皱望向红鹿河，比较谷地对岸深浅相间的岩层。",
+      "summary": "在观景台顺着一条条沟谷望出去，红鹿河谷和对岸岩层都能看见。",
       "about": "在公共观景台顺着冲沟褶皱望向红鹿河，比较谷地对岸深浅相间的岩层。",
       "operator": "斯塔兰县政府（公共观景点咨询）",
       "transport": "沿北恐龙公路行驶，驶入有盗马人峡谷标识的观景停车区。",
@@ -911,7 +911,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Kirk’s Alpaca Farm",
-      "summary": "Make the alpacas the focus of a farm visit.",
+      "summary": "Watch the herd for a moment when you arrive, then follow the staff into the visitor area.",
       "about": "Make the alpacas the focus of a farm visit. Follow the staff’s feeding instructions, then use the playground as a break before the drive back.",
       "operator": "Kirk’s Alpaca Farm",
       "transport": "Navigate using the Range Road 255 address west of Three Hills.",
@@ -950,7 +950,7 @@
     },
     "zh": {
       "name": "柯克羊驼农场",
-      "summary": "把羊驼互动作为农场游览重点，按工作人员指引喂食，返程前可让孩子在游乐区休息玩耍。",
+      "summary": "到农场先看看羊驼群，再按工作人员指引去互动区。",
       "about": "把羊驼互动作为农场游览重点，按工作人员指引喂食，返程前可让孩子在游乐区休息玩耍。",
       "operator": "柯克羊驼农场运营方",
       "transport": "用三丘镇以西的 Range Road 255 的地址导航。",
@@ -1001,7 +1001,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Michichi Creek Boardwalk",
-      "summary": "Follow the one-kilometre interpretive walk from the campground entrance.",
+      "summary": "Step onto the boardwalk by the campground entrance and look for the wetland held by the beaver dam.",
       "about": "Follow the one-kilometre interpretive walk from the campground entrance. From the raised sections, look for the dam and see how it holds water in the beaver wetland.",
       "operator": "Starland County",
       "transport": "Start in the lot at the entrance to the Michichi Dam recreation area.",
@@ -1040,7 +1040,7 @@
     },
     "zh": {
       "name": "米奇奇溪木栈道",
-      "summary": "从露营区入口走约 1 公里的解说步道。",
+      "summary": "从营地入口踏上栈道，沿着岸边找海狸坝留下的湿地。",
       "about": "从露营区入口走约 1 公里的解说步道。在架高的栈道上观察水坝怎样让湿地蓄水。",
       "operator": "斯塔兰县政府",
       "transport": "从米奇奇水坝游憩区入口的停车区出发。",
@@ -1091,7 +1091,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Napier Theatre",
-      "summary": "Catch a film at the historic single-screen cinema downtown.",
+      "summary": "Look for the projecting cinema sign downtown, then step inside the old single-screen theatre.",
       "about": "Catch a film at the historic single-screen cinema downtown. Look at the street frontage before heading inside for the show.",
       "operator": "Napier Theatre",
       "transport": "Walk to 3 Avenue East from downtown shops and restaurants.",
@@ -1130,7 +1130,7 @@
     },
     "zh": {
       "name": "内皮尔电影院",
-      "summary": "到市中心的老式单银幕影院看一场电影，进场前顺便看看临街外观。",
+      "summary": "从镇中心街上认准挑出来的影院招牌，再进这家老式单银幕影院。",
       "about": "到市中心的老式单银幕影院看一场电影，进场前顺便看看临街外观。",
       "operator": "内皮尔电影院运营方",
       "transport": "从市中心商铺和餐馆步行到东 3 大道。",
@@ -1181,7 +1181,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Rosebud Theatre",
-      "summary": "Plan a Rosebud visit around a stage production.",
+      "summary": "Give yourself time for a village walk before the show, then head to the Opera House or Studio Stage printed on your ticket.",
       "about": "Plan a Rosebud visit around a stage production. Leave a gap before curtain time to walk the hamlet and find the correct venue.",
       "operator": "Rosebud Theatre",
       "transport": "Drive to Rosebud and follow the venue address printed on your booking.",
@@ -1220,7 +1220,7 @@
     },
     "zh": {
       "name": "罗斯巴德剧院",
-      "summary": "把罗斯巴德之行安排在一场舞台演出前后，开演前留时间逛村庄、找准演出场地。",
+      "summary": "在村街走一段再看戏，票面上的歌剧院或工作室舞台就是你要找的入口。",
       "about": "把罗斯巴德之行安排在一场舞台演出前后，开演前留时间逛村庄、找准演出场地。",
       "operator": "罗斯巴德剧院运营方",
       "transport": "开车到罗斯巴德，按订票确认单上的场地地址前往。",
@@ -1271,7 +1271,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Royal Tyrrell Museum of Palaeontology",
-      "summary": "Give the galleries time: compare skeleton postures in Dinosaur Hall, then see how preparation work turns fossil finds into material scientists can study.",
+      "summary": "Start with a full skeleton in profile in Dinosaur Hall, then see how fossils get from the field to the galleries.",
       "about": "Give the galleries time: compare skeleton postures in Dinosaur Hall, then see how preparation work turns fossil finds into material scientists can study.",
       "operator": "Government of Alberta",
       "transport": "Follow North Dinosaur Trail to the signed museum entrance in Midland Provincial Park.",
@@ -1310,7 +1310,7 @@
     },
     "zh": {
       "name": "皇家泰瑞尔古生物博物馆",
-      "summary": "给展厅留足时间，在恐龙大厅比较骨架姿态，再了解化石清修如何把出土标本转为可供研究的材料。",
+      "summary": "进恐龙大厅先从侧面看一具完整骨架，再到清修展看看化石怎样走进展柜。",
       "about": "给展厅留足时间，在恐龙大厅比较骨架姿态，再了解化石清修如何把出土标本转为可供研究的材料。",
       "operator": "艾伯塔省政府",
       "transport": "沿北恐龙公路行驶，从米德兰省立公园内带博物馆标识的入口进入。",
@@ -1361,7 +1361,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "World’s Largest Dinosaur",
-      "summary": "See the giant dinosaur from the plaza, then choose whether to climb inside to its mouth for a view over town.",
+      "summary": "See all of Tyra from the plaza, or take the staircase inside for a view across town.",
       "about": "See the giant dinosaur from the plaza, then choose whether to climb inside to its mouth for a view over town.",
       "operator": "Drumheller and District Chamber of Commerce",
       "transport": "Head to the visitor information site off 1 Avenue West.",
@@ -1400,7 +1400,7 @@
     },
     "zh": {
       "name": "世界最大恐龙雕像",
-      "summary": "先在广场看巨型恐龙全貌，再决定是否沿内部楼梯走到恐龙嘴里俯瞰小镇。",
+      "summary": "巨型恐龙泰拉在广场上就能看全，想俯瞰小镇，再走它肚子里的楼梯。",
       "about": "先在广场看巨型恐龙全貌，再决定是否沿内部楼梯走到恐龙嘴里俯瞰小镇。",
       "operator": "德兰赫勒及地区商会",
       "transport": "前往西 1 大道旁的游客咨询中心。",
@@ -1451,7 +1451,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "11 Bridges to Wayne",
-      "summary": "Follow the road as it crosses Rosebud Creek again and again.",
+      "summary": "Turn onto Highway 10X at Rosedale and follow the creek as it winds under the bridges on the way to Wayne.",
       "about": "Follow the road as it crosses Rosebud Creek again and again. The bridges make sense as one drive with Wayne as the turnaround point.",
       "operator": "Government of Alberta (Highway 10X)",
       "transport": "Turn onto Highway 10X at Rosedale and follow it to Wayne.",
@@ -1490,7 +1490,7 @@
     },
     "zh": {
       "name": "韦恩十一桥公路",
-      "summary": "沿公路多次穿过罗斯巴德溪，把十一座桥串成一段车程，到韦恩后折返。",
+      "summary": "从罗斯代尔转上 10X 号公路，溪流就在桥下反复转弯，一路把你带到韦恩。",
       "about": "沿公路多次穿过罗斯巴德溪，把十一座桥串成一段车程，到韦恩后折返。",
       "operator": "艾伯塔省政府（10X 号公路）",
       "transport": "在罗斯代尔转入 10X 号公路，一直开到韦恩。",
@@ -1541,7 +1541,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Bleriot Ferry",
-      "summary": "At the river crossing, watch the cable ferry link the two ends of Highway 838.",
+      "summary": "While you wait at the landing, watch the cable ferry line up with the ramp and link the two banks.",
       "about": "At the river crossing, watch the cable ferry link the two ends of Highway 838. The ride gives a river-level view of the valley.",
       "operator": "Government of Alberta",
       "transport": "Follow Highway 838 to the ferry landing on the side that fits your loop.",
@@ -1580,7 +1580,7 @@
     },
     "zh": {
       "name": "布莱里奥渡轮",
-      "summary": "在红鹿河渡口看缆索渡船连接 838 号公路两端。",
+      "summary": "到了渡口，等船时就能看缆索渡船怎样贴上坡道、接通两岸。",
       "about": "在红鹿河渡口看缆索渡船连接 838 号公路两端。乘船可从水面高度观察河谷。",
       "operator": "艾伯塔省政府",
       "transport": "沿 838 号公路前往适合当日环线的一侧渡口。",
@@ -1631,7 +1631,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Dinosaur Trail Golf & Country Club",
-      "summary": "The golf course uses the coulees as part of the layout, especially on the back nine.",
+      "summary": "Once you see the coulees alongside the fairways, it is easy to see why the back nine rewards checking the hole layout first.",
       "about": "The golf course uses the coulees as part of the layout, especially on the back nine. Choose the driving range if you want a shorter stop than a round.",
       "operator": "Dinosaur Trail Golf & Country Club",
       "transport": "Follow North Dinosaur Trail to the signed clubhouse entrance.",
@@ -1670,7 +1670,7 @@
     },
     "zh": {
       "name": "恐龙公路高尔夫乡村俱乐部",
-      "summary": "球场把冲沟纳入球道设计，后九洞尤其明显。",
+      "summary": "站上球道再看两侧冲沟，就知道后九洞为什么值得先看球洞示意图。",
       "about": "球场把冲沟纳入球道设计，后九洞尤其明显。时间不够打一轮时，可以选练习场。",
       "operator": "恐龙公路高尔夫乡村俱乐部",
       "transport": "沿北恐龙公路驶至有标识的会所入口。",
@@ -1721,7 +1721,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Drumheller Skatepark",
-      "summary": "The skatepark has a tiered bowl and a street section with stairs and rails.",
+      "summary": "Watch a run from the edge first: the street section and the bowl call for different lines.",
       "about": "The skatepark has a tiered bowl and a street section with stairs and rails. Choose the section that matches your experience and wait for a clear run.",
       "operator": "Town of Drumheller (Centennial Park visitor information)",
       "transport": "Go to the recreation area off 1 Avenue West downtown.",
@@ -1760,7 +1760,7 @@
     },
     "zh": {
       "name": "德兰赫勒滑板公园",
-      "summary": "公园设有分层碗池，以及带台阶和扶手的街式区。",
+      "summary": "进场先从边缘看一轮，街式区的台阶和碗池曲面各有一套走法。",
       "about": "公园设有分层碗池，以及带台阶和扶手的街式区。按熟练程度选区，等线路无人才出发。",
       "operator": "德兰赫勒镇政府（百年纪念公园游览资讯）",
       "transport": "前往市中心西 1 大道旁的游憩区。",
@@ -1811,7 +1811,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Homestead Antique Museum",
-      "summary": "Look for the catalogue house and the domestic objects around it.",
+      "summary": "After the furniture displays, visit the catalogue house to see where those everyday objects belonged.",
       "about": "Look for the catalogue house and the domestic objects around it. The exhibits show what families could order and what everyday rooms once looked like.",
       "operator": "Homestead Antique Museum",
       "transport": "Use the museum driveway off North Dinosaur Trail northwest of downtown.",
@@ -1850,7 +1850,7 @@
     },
     "zh": {
       "name": "家园古董博物馆",
-      "summary": "找找从邮购目录订来的房子，看看周围的家庭用品，体会以前人们怎样置办住宅与家居。",
+      "summary": "看完老家具，再进邮购房屋看看这些日用品当年放在哪里。",
       "about": "找找从邮购目录订来的房子，看看周围的家庭用品，体会以前人们怎样置办住宅与家居。",
       "operator": "家园古董博物馆馆方",
       "transport": "从市中心向西北，沿北恐龙公路驶入馆方车道。",
@@ -1901,7 +1901,7 @@
     "photoCredit": "Travel Alberta",
     "en": {
       "name": "Kaleidoscope Theatre",
-      "summary": "Time your visit for a community production, from independent shows to familiar seasonal plays.",
+      "summary": "Use the high school’s southwest theatre door for an evening performance by Drumheller’s community company.",
       "about": "Time your visit for a community production, from independent shows to familiar seasonal plays. It is a practical evening option after the eastern valley stops.",
       "operator": "Kaleidoscope Theatre Society",
       "transport": "At Drumheller Valley High School, use the southwest entrance through the gates facing Walmart.",
@@ -1940,7 +1940,7 @@
     },
     "zh": {
       "name": "万花筒社区剧院",
-      "summary": "按社区剧团节目安排到访，可看独立制作或熟悉的节庆剧目。",
+      "summary": "从高中西南侧的剧院门入场，晚上就能在这里看德兰赫勒社区剧团演出。",
       "about": "按社区剧团节目安排到访，可看独立制作或熟悉的节庆剧目。游览河谷东段后，可把演出安排在晚上。",
       "operator": "万花筒剧院协会",
       "transport": "到德兰赫勒谷高中，从面向沃尔玛的门进入，走校舍西南侧入口。",
@@ -1991,7 +1991,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Little Church",
-      "summary": "Built as a place for worship and reflection, the roadside church has six single-person pews.",
+      "summary": "The steeple and doorway catch your eye first. Step inside and there are just six individual pews.",
       "about": "Built as a place for worship and reflection, the roadside church has six single-person pews. Pause outside to see the scale of the building before looking in.",
       "operator": "Drumheller and District Chamber of Commerce",
       "transport": "Use the signed stop on Highway 838 near the Royal Tyrrell Museum.",
@@ -2030,7 +2030,7 @@
     },
     "zh": {
       "name": "德兰赫勒小教堂",
-      "summary": "这座路边小教堂用于礼拜与静思，里面仅有六个单人座位。",
+      "summary": "从路边走近，先看到尖塔和门廊，进门才发现里面只有六个单人座位。",
       "about": "这座路边小教堂用于礼拜与静思，里面仅有六个单人座位。先看外观比例，再入内参观。",
       "operator": "德兰赫勒及地区商会",
       "transport": "走 838 号公路，驶入皇家泰瑞尔博物馆附近带标识的停靠点。",
@@ -2081,7 +2081,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Memorial Arena",
-      "summary": "Choose between a public skating session and a Drumheller Dragons hockey game.",
+      "summary": "Pick a public skate session or take a seat in the stands to watch the Drumheller Dragons.",
       "about": "Choose between a public skating session and a Drumheller Dragons hockey game. A game puts the local junior team at the centre of the visit.",
       "operator": "Town of Drumheller",
       "transport": "Use the town-listed Memorial Arena address on Riverside Drive West and follow the arena entrance signs.",
@@ -2120,7 +2120,7 @@
     },
     "zh": {
       "name": "德兰赫勒纪念冰场",
-      "summary": "按兴趣选公众滑冰或德兰赫勒龙队比赛。",
+      "summary": "来到冰场，按日程选一场公众滑冰，或坐进看台给德兰赫勒龙队加油。",
       "about": "按兴趣选公众滑冰或德兰赫勒龙队比赛。若来看比赛，主角是本地青年冰球队。",
       "operator": "德兰赫勒镇政府",
       "transport": "按镇政府公布的西河滨大道地址前往，现场跟随冰场入口标识。",
@@ -2171,7 +2171,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Midland Provincial Park",
-      "summary": "See coal-cutting machinery and the old mining company office on the interpretive trail.",
+      "summary": "Walk the coal mine interpretive trail past the old office and machinery, right in the badlands where that history took place.",
       "about": "See coal-cutting machinery and the old mining company office on the interpretive trail. For a picnic instead, use the McMullen Island day-use area, which has a paved trail connection.",
       "operator": "Alberta Parks",
       "transport": "Use the signed provincial park access from Highway 838 and select the day-use area before starting navigation.",
@@ -2210,7 +2210,7 @@
     },
     "zh": {
       "name": "米德兰省立公园",
-      "summary": "沿矿业解说步道看采煤机和旧矿业公司办公室。",
+      "summary": "沿煤矿解说步道走，旧办公室和采煤机把这片荒地的矿业历史摆在眼前。",
       "about": "沿矿业解说步道看采煤机和旧矿业公司办公室。若想野餐，可去麦克马伦岛日间游览区，那里有铺装步道相连。",
       "operator": "艾伯塔省公园管理局",
       "transport": "从 838 号公路走有标识的省立公园入口，导航前先选定要去的日间游览区。",
@@ -2261,7 +2261,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Newcastle Beach & Boat Launch",
-      "summary": "Start at the riverbank for the Red Deer River view.",
+      "summary": "Walk along the bank toward the boat ramp for a view of the Red Deer River and Newcastle Recreation Area.",
       "about": "Start at the riverbank for the Red Deer River view. The recreation area also has trails, a playground and a fenced dog park.",
       "operator": "Town of Drumheller",
       "transport": "Take 10 Street West to the Newcastle Recreation Area parking lot.",
@@ -2300,7 +2300,7 @@
     },
     "zh": {
       "name": "纽卡斯尔河滩与下水坡道",
-      "summary": "先到河岸看红鹿河。",
+      "summary": "沿河岸走到下水坡道旁，红鹿河弯道和纽卡斯尔游憩区就在眼前。",
       "about": "先到河岸看红鹿河。游憩区还设有步道、儿童游乐区及带围栏的狗公园。",
       "operator": "德兰赫勒镇政府",
       "transport": "沿西 10 街前往纽卡斯尔游憩区停车场。",
@@ -2351,7 +2351,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Rosebud Centennial Museum",
-      "summary": "Start with the furnished rooms and ranch exhibits.",
+      "summary": "Start among the furnished rooms in Rosebud, then follow the ranch exhibits into the stories behind everyday life here.",
       "about": "Start with the furnished rooms and ranch exhibits. Ask for the historical walking guide before stepping out to see the village sites for yourself.",
       "operator": "Rosebud Centennial Museum",
       "transport": "Go to Main Street in Rosebud; the museum publishes wheelchair access.",
@@ -2390,7 +2390,7 @@
     },
     "zh": {
       "name": "罗斯巴德百年纪念博物馆",
-      "summary": "先看陈设完整的旧居房间和牧场展，再领取历史步行指南，出门对照村内地点。",
+      "summary": "走进罗斯巴德的旧居展厅，先看家用物品，再去牧场展找它们背后的生活故事。",
       "about": "先看陈设完整的旧居房间和牧场展，再领取历史步行指南，出门对照村内地点。",
       "operator": "罗斯巴德百年纪念博物馆馆方",
       "transport": "前往罗斯巴德主街，馆方公布场馆支持轮椅通行。",
@@ -2441,7 +2441,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Rotary Spray Park",
-      "summary": "Use the outdoor spray area as a warm-weather break next to the dinosaur plaza.",
+      "summary": "After seeing the giant dinosaur, walk a few steps across the plaza to the outdoor spray area.",
       "about": "Use the outdoor spray area as a warm-weather break next to the dinosaur plaza. Pack a towel and change of clothes before starting the day.",
       "operator": "Town of Drumheller",
       "transport": "Walk from the visitor information plaza off 1 Avenue West.",
@@ -2480,7 +2480,7 @@
     },
     "zh": {
       "name": "扶轮喷水公园",
-      "summary": "天气暖时可把恐龙广场旁的户外喷水区当作玩水休息站，出门前备上毛巾和换洗衣服。",
+      "summary": "看完广场上的巨型恐龙，带孩子走几步就到了户外喷水区。",
       "about": "天气暖时可把恐龙广场旁的户外喷水区当作玩水休息站，出门前备上毛巾和换洗衣服。",
       "operator": "德兰赫勒镇政府",
       "transport": "从西 1 大道旁的游客咨询广场步行过去。",
@@ -2531,7 +2531,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Rowley Ghost Town",
-      "summary": "Walk the compact townsite and compare the grain elevators with the storefronts, church and community hall.",
+      "summary": "Take a slow walk along Rowley’s streets, where the grain elevators stand tall beyond the old storefronts.",
       "about": "Walk the compact townsite and compare the grain elevators with the storefronts, church and community hall. Some buildings are seen from the street.",
       "operator": "Starland County (hamlet jurisdiction)",
       "transport": "Drive north of Drumheller to the hamlet of Rowley and keep to public streets.",
@@ -2570,7 +2570,7 @@
     },
     "zh": {
       "name": "罗利历史村",
-      "summary": "步行穿过紧凑的村街，对照谷物升降塔、店面、教堂和社区礼堂。",
+      "summary": "沿罗利村街慢慢走，老店面后方的几座粮塔从远处就能认出来。",
       "about": "步行穿过紧凑的村街，对照谷物升降塔、店面、教堂和社区礼堂。部分建筑适合从街上看外观。",
       "operator": "斯塔兰县政府（村域行政管辖）",
       "transport": "从德兰赫勒向北开到罗利村，沿公共道路参观。",
@@ -2622,7 +2622,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Sandstone Lanes Bowling Alley",
-      "summary": "Try Canadian five-pin bowling on one of the eight lanes.",
+      "summary": "Watch a frame of five-pin bowling when you arrive, so children and first-timers can see how a turn works.",
       "about": "Try Canadian five-pin bowling on one of the eight lanes. Pick a glow-bowling session if your group wants the lights-and-music setup.",
       "operator": "Sandstone Lanes",
       "transport": "Drive to the alley on 11 Avenue SE in Drumheller.",
@@ -2661,7 +2661,7 @@
     },
     "zh": {
       "name": "砂岩保龄球馆",
-      "summary": "在八条球道之一试试加拿大五柱保龄球，喜欢灯光氛围可选荧光保龄球场次。",
+      "summary": "到球馆先看一轮五柱保龄球，孩子和第一次来的人马上就能看懂怎么玩。",
       "about": "在八条球道之一试试加拿大五柱保龄球，喜欢灯光氛围可选荧光保龄球场次。",
       "operator": "砂岩保龄球馆运营方",
       "transport": "驾车前往德兰赫勒东南 11 大道的球馆。",
@@ -2712,7 +2712,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Star Mine Suspension Bridge",
-      "summary": "At the Rosedale riverbank, look along the footbridge once used by miners to reach the other side of the Red Deer River.",
+      "summary": "At the Rosedale riverbank, follow the bridge cables with your eyes along the route miners once took across the Red Deer River.",
       "about": "At the Rosedale riverbank, look along the footbridge once used by miners to reach the other side of the Red Deer River.",
       "operator": "Town of Drumheller",
       "transport": "From Highway 10 in Rosedale, follow Mabbot Road to the signed bridge approach.",
@@ -2751,7 +2751,7 @@
     },
     "zh": {
       "name": "星矿吊桥",
-      "summary": "在罗斯代尔河岸顺着步行吊桥望过去，这里曾是矿工横跨红鹿河的通道。",
+      "summary": "走到罗斯代尔河岸，顺着吊桥的悬索望去，就是矿工当年过红鹿河的方向。",
       "about": "在罗斯代尔河岸顺着步行吊桥望过去，这里曾是矿工横跨红鹿河的通道。",
       "operator": "德兰赫勒镇政府",
       "transport": "在罗斯代尔从 10 号公路转入马博特路，沿标识到吊桥入口。",
@@ -2802,7 +2802,7 @@
     "photoCredit": "Travel Drumheller",
     "en": {
       "name": "Western GM Drumheller Gallery",
-      "summary": "Look for the gallery inside the Badlands Community Facility.",
+      "summary": "Find the gallery inside the Badlands Community Facility, read the exhibition introduction and take your time along the walls.",
       "about": "Look for the gallery inside the Badlands Community Facility. The library schedules rotating exhibitions of Alberta artists, so check what is showing for your dates.",
       "operator": "Drumheller Public Library",
       "transport": "Use the community facility entrance on Veterans Way.",
@@ -2841,7 +2841,7 @@
     },
     "zh": {
       "name": "西部通用德兰赫勒美术展厅",
-      "summary": "到荒地社区设施内找展厅。",
+      "summary": "进荒地社区设施找到展厅，先读门口展览说明，再沿展墙慢慢看。",
       "about": "到荒地社区设施内找展厅。公共图书馆轮换展出艾伯塔艺术家的作品，出发前可按日期看看展览。",
       "operator": "德兰赫勒公共图书馆",
       "transport": "从退伍军人路上的社区设施入口进入。",
