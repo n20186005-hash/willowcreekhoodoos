@@ -160,8 +160,8 @@
           "Use the Willow Creek Hoodoos pin at Coulee Way, rather than using the entire Highway 10 scenic route as a destination."
         ],
         [
-          "Is the lot beside the trail?",
-          "Yes. Look for the marked pedestrian start at the visitor lot."
+          "How do I reach the path from my car?",
+          "The formations are across the road. Follow pedestrian signs and check for traffic before crossing."
         ],
         [
           "Can I use the same parking plan at the museum?",
@@ -174,6 +174,10 @@
         [
           "What should I load before driving out?",
           "Save the destination and town parking page so you can find both at the lot."
+        ],
+        [
+          "What if I have a disability parking placard?",
+          "The Town allows free parking in designated accessible spaces with the placard visibly displayed."
         ]
       ]
     },
@@ -194,8 +198,8 @@
           "选 Coulee Way 的柳溪石柱群地点，避免把整条 10 号公路风景线设为目的地。"
         ],
         [
-          "停车场离步道近吗？",
-          "在停车区找有标识的步道起点即可。"
+          "停车后如何到步道？",
+          "石柱群在路对面。按行人指示走，确认来往车辆后再过路。"
         ],
         [
           "博物馆停车规则一样吗？",
@@ -208,6 +212,10 @@
         [
           "出发前先保存什么？",
           "先保存景点导航和镇政府停车页面，到停车区后能直接查看。"
+        ],
+        [
+          "有残障停车证怎么停？",
+          "镇政府允许在指定无障碍车位免费停车，须把有效停车证放在车内显眼处。"
         ]
       ]
     }
@@ -245,6 +253,10 @@
         [
           "Can children climb the rock formations?",
           "Keep children on the designated paths. Use the viewpoint to show the caprock without touching the pillars."
+        ],
+        [
+          "Can I follow the tracks up the hill?",
+          "If the path is closed, muddy or icy, turn back. A line of footprints up the slope does not mark a public trail. Never climb the pillars or cut across the banks."
         ]
       ]
     },
@@ -279,6 +291,10 @@
         [
           "孩子能爬石柱吗？",
           "带孩子留在指定步道，在观景点观察岩帽，避免接触柱身。"
+        ],
+        [
+          "可以沿脚印走上山坡吗？",
+          "遇到封闭标志、泥泞或结冰就原路折返。坡面上有人踩出的脚印，也不代表那里允许通行。不要攀爬石柱或切过土坡。"
         ]
       ]
     }

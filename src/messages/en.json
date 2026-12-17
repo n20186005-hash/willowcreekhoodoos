@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Willow Creek Hoodoos, Drumheller | Trail, Parking & Visitor Guide",
-    "description": "Plan your visit to Willow Creek Hoodoos near Drumheller, Alberta. Explore the hoodoo trail, parking and directions, the best times to visit and photos - minutes from the Royal Tyrrell Museum."
+    "title": "Drumheller Hoodoos | Willow Creek Trail & Parking",
+    "description": "Find Willow Creek Hoodoos on Highway 10 east of Drumheller. Learn to spot the caprocks, find the signed parking lot and follow the designated 0.5 km loop."
   },
   "header": {
     "home": "Home",
@@ -13,7 +13,7 @@
   },
   "hero": {
     "title": "Willow Creek Hoodoos (Drumheller)",
-    "subtitle": "Scenic spot — iconic sandstone hoodoos with rock caps in the Canadian Badlands",
+    "subtitle": "Capped sandstone pillars along Highway 10 east of Drumheller",
     "rating": "4.6",
     "reviewCount": "6,642 Google reviews",
     "type": "Scenic Spot · Alberta Must-Visit",
@@ -21,7 +21,7 @@
   },
   "intro": {
     "title": "Discover Willow Creek Hoodoos",
-    "entityIntro": "Welcome to Willow Creek Hoodoos (Drumheller), the iconic sandstone hoodoo formation recognised worldwide as a must-visit scenic spot in Alberta's Canadian Badlands. Located in the heart of Drumheller, Alberta, Canada, this destination serves as a primary stop for travellers exploring the Drumheller Valley and the wider Alberta Badlands.",
+    "entityIntro": "The Drumheller Hoodoos are the capped pillars at Willow Creek. For directions, choose Willow Creek Hoodoos on Coulee Way. The Hoodoo Trail name also appears on maps of the longer scenic drive.",
     "breadcrumbLabel": "Location hierarchy",
     "breadcrumbItems": [
       "Willow Creek Hoodoos",
@@ -29,11 +29,11 @@
       "Alberta",
       "Canada"
     ],
-    "description": "Willow Creek Hoodoos is a spectacular scenic spot located near Drumheller, Alberta, Canada. This natural landmark features unique hoodoo rock formations created by centuries of erosion and weathering.\n\nHoodoos are tall, thin rock spires that rise from the ground, formed by differential erosion of sedimentary rock. These fascinating geological structures are the result of thousands of years of natural forces shaping the landscape.\n\nLocated along Coulee Way in the heart of the Canadian Badlands, Willow Creek Hoodoos offers visitors a chance to witness these incredible natural sculptures up close and learn about the geological history of Alberta's prairie region.",
+    "description": "Look for a broad stone cap over a narrower sandstone column. The harder cap slows erosion directly beneath it. Compare the sheltered column with the exposed slope beside it from a marked lookout.\n\nFrom the Drumheller Visitor Information Centre, follow Highway 10 east for about 16 km. Look for Willow Creek Hoodoos at Coulee Way.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "The site is accessible year-round, with best conditions from May to October",
+        "Check posted restrictions before walking. Parking hours do not establish trail access.",
         "Wear sturdy walking shoes as the terrain can be uneven",
         "Bring water and sun protection, especially during summer months",
         "Visit during golden hour (sunrise or sunset) for the best photography lighting",
@@ -45,7 +45,7 @@
       "items": [
         "Unique hoodoo rock formations sculpted by natural erosion",
         "Located in the scenic Canadian Badlands region",
-        "Easy access with parking available on-site",
+        "Signed visitor parking across the road",
         "Great educational opportunity to learn about geology and erosion",
         "Perfect stop when exploring Drumheller's dinosaur country"
       ]
@@ -121,7 +121,7 @@
   "hours": {
     "title": "Visiting Hours",
     "park": "Site Access",
-    "parkTime": "Open year-round, dawn to dusk",
+    "parkTime": "Check posted restrictions before walking. Parking hours do not establish trail access.",
     "bestTime": "Best Time to Visit",
     "bestTimeSpring": "Spring (May-June): Mild weather, wildflowers in bloom",
     "bestTimeSummer": "Summer (July-August): Warm days, best for photography (arrive early to avoid heat)",
@@ -139,13 +139,13 @@
     "guidedPrice": "Self-guided visit. Guided tours may be available through local tour operators in Drumheller."
   },
   "parking": {
-    "note": "Paid parking applies at the Hoodoos lot during the Town of Drumheller's designated visitor season. Rates and payment instructions change by season.",
+    "note": "The Town lists visitor parking at $5 CAD per hour from May 1 to October 31, daily from 9 am to 9 pm. Check the HotSpot sign at the lot for current terms and payment instructions.",
     "policyLabel": "Check current rates on the Town of Drumheller visitor parking page"
   },
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Drumheller Town Center",
-    "fromCenterDesc": "Drive about 10-15 minutes from downtown Drumheller. Follow signs to Hoodoo Trail (Highway 10).",
+    "fromCenterDesc": "From the Drumheller Visitor Information Centre, follow Highway 10 east for about 16 km. Look for Willow Creek Hoodoos at Coulee Way.",
     "fromStation": "From Calgary",
     "fromStationDesc": "Drive about 1.5 hours from Calgary via Highway 2 North and Highway 9 East to Drumheller.",
     "fromAirport": "From Calgary International Airport (YYC)",
@@ -155,20 +155,20 @@
     "walking": "Walking or Biking",
     "walkingDesc": "Not recommended from town center due to distance and lack of dedicated pathways. Best to drive or take a tour.",
     "driving": "Driving & Parking",
-    "drivingDesc": "Paid parking applies at the Hoodoos lot during the visitor season. The road is paved and accessible by all vehicles. Follow signs to 'Hoodoos' from Drumheller town center, and check the Town of Drumheller parking page for current rates."
+    "drivingDesc": "Use the signed Hoodoos parking lot across the road from the formations. If all marked spaces are taken, return later. Keep the highway shoulder and access lanes clear."
   },
   "route": {
     "title": "Recommended Visit Route",
-    "overview": "Willow Creek Hoodoos is perfect for a 1-2 hour visit. We recommend arriving in the morning or late afternoon for the best lighting and fewer crowds. Plan about 1-2 hours to explore the site, take photos, and read the interpretive signs.",
+    "overview": "Allow 30–60 minutes for photos and the interpretive signs. There is no need to finish the loop to see the caprocks.",
     "steps": [
-      "Start at the parking area on Coulee Way",
-      "Follow the designated pathway to the main viewpoint",
-      "Take photos from the viewing platform",
-      "Walk along the interpretive trail to learn about hoodoo formation",
-      "Read the educational signs about geology and local history",
-      "Explore different angles for photography",
-      "Visit the nearby Hoodoo Trail for more scenic views",
-      "Continue to other Drumheller attractions (Royal Tyrrell Museum, Dinosaur Trail)"
+      "Follow Highway 10 east and look for the Hoodoos lot.",
+      "Park in a marked space and check the payment sign.",
+      "Follow pedestrian signs to the trail entrance and check for closures.",
+      "Read the geology panel to see how caprock protects softer sandstone.",
+      "Stop at an open lookout and compare the caps with the pillars below.",
+      "Zoom in from the path for detail without approaching the rock.",
+      "Return by the marked path if the next section is slippery or closed.",
+      "Follow pedestrian signs back to the lot and check traffic before crossing."
     ]
   },
   "photoSpots": {
@@ -280,31 +280,31 @@
       },
       {
         "question": "Where is Willow Creek Hoodoos located?",
-        "answer": "Willow Creek Hoodoos is located along Coulee Way in Drumheller, Alberta, Canada (Google Maps plus code 9FJ8+78 Drumheller, Alberta), in the heart of the Canadian Badlands. The geographic coordinates are approximately 51.3806° N, 112.5342° W."
+        "answer": "From the Drumheller Visitor Information Centre, follow Highway 10 east for about 16 km. Look for Willow Creek Hoodoos at Coulee Way."
       },
       {
         "question": "Is Willow Creek Hoodoos free to visit?",
-        "answer": "Yes. Willow Creek Hoodoos is a public scenic spot and entry is free of charge year-round. Visitors can walk the interpretive trail around the hoodoos from dawn to dusk without paying an entrance fee."
+        "answer": "There is no admission ticket. The Town charges separately for visitor parking during posted periods."
       },
       {
         "question": "How long is the Willow Creek Hoodoos hike and how difficult is it?",
-        "answer": "The Willow Creek Hoodoos hike is a short, family-friendly loop of roughly 1–2 kilometres. Plan about 60–90 minutes to walk the trail, photograph the hoodoos and read the interpretive signs. Sturdy shoes are recommended as the terrain is uneven."
+        "answer": "The Town describes a 0.5 km loop around the protected formations. Follow only the designated sections open on the day. Steps and uneven surfaces can make even this short walk difficult."
       },
       {
         "question": "What is the best time of year or day to visit Willow Creek Hoodoos?",
-        "answer": "Late spring through mid-autumn (May to October) is the best window, with sunrise and sunset providing the softest light on the sandstone pillars. Winter visits are possible but bring warm layers; the snow-capped hoodoos are especially photogenic."
+        "answer": "Choose daylight with dry footing. Check weather and access notices before leaving, especially after rain or snow."
       },
       {
         "question": "What other attractions are near Willow Creek Hoodoos in Drumheller?",
-        "answer": "From Willow Creek Hoodoos you can easily reach the Royal Tyrrell Museum of Palaeontology, drive the famous Hoodoo Trail, hike Horseshoe Canyon, or continue along the Dinosaur Trail to the Atlas Coal Mine National Historic Site — all within roughly 30 minutes of Drumheller."
+        "answer": "Continue east to East Coulee School Museum or Atlas Coal Mine. Check their opening dates separately before making the drive."
       },
       {
         "question": "Can I climb the hoodoos or take rocks home?",
-        "answer": "No. Climbing the hoodoos, removing rocks, and stepping off the designated paths are strictly prohibited to protect the fragile sandstone formations. Willow Creek Hoodoos is jointly stewarded by the Town of Drumheller and Alberta Parks."
+        "answer": "No. Leave rocks in place and photograph the formations from the designated path."
       },
       {
         "question": "Where can I park when visiting Willow Creek Hoodoos?",
-        "answer": "Paid parking applies at the Hoodoos lot during the Town of Drumheller's designated visitor season. The lot sits along Coulee Way directly beside the trailhead and fits cars, RVs and tour buses. Rates and payment instructions change by season, so check current details on the Town of Drumheller visitor parking page before you arrive: https://www.drumheller.ca/live/pay-parking/visitor-parking"
+        "answer": "Use the signed Hoodoos parking lot across the road from the formations. If all marked spaces are taken, return later. Keep the highway shoulder and access lanes clear."
       },
       {
         "question": "Are there washrooms or restrooms near Willow Creek Hoodoos?",
@@ -375,7 +375,7 @@
       {
         "id": "parking",
         "title": "Parking & Vehicle Access",
-        "text": "Paid parking applies at the Hoodoos lot during the Town of Drumheller's designated visitor season. The lot sits along Coulee Way beside the trailhead and fits cars, RVs and tour buses. Rates and payment change by season, so confirm current details on the Town of Drumheller visitor parking page before you arrive. The final stretch of road is paved; in winter, check for ice before driving."
+        "text": "Use the signed Hoodoos parking lot across the road from the formations. If all marked spaces are taken, return later. Keep the highway shoulder and access lanes clear."
       },
       {
         "id": "dining",
@@ -538,7 +538,7 @@
         "heading": "What to budget for each stop",
         "paragraphs": [
           "Allow two to three hours for the galleries and fossil preparation area. Reserve a timed museum ticket for your chosen date. Adult admission is CAD 25.",
-          "Willow Creek Hoodoos: the open-air site is free and accessible year-round. Allow 30-60 minutes to walk the trail and viewpoints, or longer for photography. Paid parking applies at the Hoodoos lot during the visitor season — confirm current rates on the Town of Drumheller parking page."
+          "Willow Creek Hoodoos: allow 30–60 minutes if conditions permit. Check the trail notices on arrival and budget separately for seasonal parking."
         ]
       },
       {
@@ -593,17 +593,17 @@
   },
   "parkingAndDirections": {
     "meta": {
-      "title": "Willow Creek Hoodoos Parking & Directions (Drumheller)",
-      "description": "How to get to Willow Creek Hoodoos near Drumheller: driving directions from Calgary and Drumheller, the paid parking lot at the site, and tips for RVs and buses."
+      "title": "Drumheller Hoodoos Parking | Fees & Highway 10 Directions",
+      "description": "Find the signed Hoodoos lot across from Willow Creek Hoodoos on Highway 10. Check seasonal parking hours, the hourly rate and what to do if the lot is full."
     },
     "pageTitle": "Willow Creek Hoodoos: Parking & Directions",
-    "standfirst": "Practical directions for reaching Willow Creek Hoodoos, the paid parking at the site, and how to plan the drive from Calgary or Drumheller town centre.",
+    "standfirst": "Use the signed Hoodoos parking lot across the road from the formations. If all marked spaces are taken, return later. Keep the highway shoulder and access lanes clear.",
     "sections": [
       {
         "heading": "Getting there from Drumheller town centre",
         "paragraphs": [
-          "Willow Creek Hoodoos is about a 10-15 minute drive from downtown Drumheller. Follow the signs to the Hoodoo Trail (Highway 10) and then to 'Hoodoos'; the site sits along Coulee Way on the south side of the valley.",
-          "The final approach is paved and suitable for cars, RVs and tour buses. There is no public transit to the site, so driving or joining a guided tour from Calgary or Drumheller is the most reliable option."
+          "From the Drumheller Visitor Information Centre, follow Highway 10 east for about 16 km. Look for Willow Creek Hoodoos at Coulee Way.",
+          "Save the attraction pin before setting off. On arrival, follow parking signs to the entrance even if the pin is on the opposite side of the road."
         ]
       },
       {
@@ -616,14 +616,14 @@
       {
         "heading": "Parking at the site",
         "paragraphs": [
-          "Paid parking applies at the Hoodoos lot during the Town of Drumheller's designated visitor season. The lot sits along Coulee Way directly beside the trailhead and fits cars, RVs and tour buses.",
-          "Rates and payment instructions change by season. Confirm current details on the Town of Drumheller visitor parking page before you set off, and carry a payment method that works at the lot."
+          "The Town lists visitor parking at $5 CAD per hour from May 1 to October 31, daily from 9 am to 9 pm. Check the HotSpot sign at the lot for current terms and payment instructions.",
+          "Check posted restrictions before walking. Parking hours do not establish trail access."
         ]
       },
       {
         "heading": "Tips for RVs, buses and families",
         "paragraphs": [
-          "The lot and access road are paved, but the trail surface is uneven gravel — sturdy shoes are recommended and the trail is not step-free. In peak summer the lot fills early, so arrive in the morning.",
+          "For a bus or RV, check the space markings before unloading. Keep children together and follow pedestrian signs to cross the road.",
           "There are no permanent public washrooms at the trailhead. Plan restroom stops in Drumheller town centre before you arrive, and carry water, especially on hot days."
         ]
       }
@@ -631,38 +631,36 @@
   },
   "hoodoosTrailGuide": {
     "meta": {
-      "title": "Willow Creek Hoodoos Trail Guide (Drumheller)",
-      "description": "Walk the designated Willow Creek Hoodoos paths from Coulee Way, with advice on footing, viewpoints, photography and daylight."
+      "title": "Drumheller Hoodoos Trail | 0.5 km Loop & Viewpoints",
+      "description": "See the Willow Creek caprocks from designated lookouts. Check where to walk, when to turn back and how to avoid unmarked tracks on the Badlands slopes."
     },
     "pageTitle": "Willow Creek Hoodoos Trail Guide",
-    "standfirst": "Everything you need to know about walking the Willow Creek Hoodoos trail — distance, surface, viewpoints and the best light for photography.",
+    "standfirst": "The Town describes a 0.5 km loop around the protected formations. Follow only the designated sections open on the day. Steps and uneven surfaces can make even this short walk difficult.",
     "sections": [
       {
-        "heading": "Trail at a glance",
+        "heading": "From the lot to the first lookout",
         "paragraphs": [
-          "Allow 30–60 minutes for the signed public viewpoints, and extra time for photographs and the interpretation boards. Start and finish at the Coulee Way lot.",
-          "The surface is uneven, loose gravel with a few steps near the viewpoint. It is not step-free, so wear sturdy footwear and take care with children and strollers."
+          "Follow the pedestrian signs across the road. At the entrance, read the notices before heading to an open viewpoint. If stairs are a barrier, check the return route before descending."
         ]
       },
       {
         "heading": "Highlights along the route",
         "paragraphs": [
-          "Start at the parking area on Coulee Way and follow the designated pathway to the main viewing platform, which looks out over the cluster of hoodoos and the Badlands beyond.",
-          "Interpretive signs along the trail explain how the sandstone pillars formed, and the close-up rock faces show the sedimentary layers that record an ancient river floodplain."
+          "Look for a broad stone cap over a narrower sandstone column. The harder cap slows erosion directly beneath it. Compare the sheltered column with the exposed slope beside it from a marked lookout.",
+          "For a close-up, zoom in from the path. Leave room for other walkers on the steps."
         ]
       },
       {
         "heading": "Best time to walk",
         "paragraphs": [
-          "Late spring through mid-autumn (May to October) is the most comfortable window, with sunrise and sunset giving the softest light on the sandstone. Summer afternoons are hot and the trail has almost no shade.",
-          "In winter the hoodoos dusted with snow are especially photogenic, but the path can be icy — wear non-slip boots and walk slowly."
+          "Choose daylight with dry footing. Check weather and access notices before leaving, especially after rain or snow.",
+          "Check posted restrictions before walking. Parking hours do not establish trail access."
         ]
       },
       {
         "heading": "Trail etiquette & safety",
         "paragraphs": [
-          "Stay on the marked pathway and never climb the hoodoos or remove rocks — the sandstone is fragile and protected. Keep back from the soft cliff edges at the viewpoint.",
-          "Weather in the coulees changes fast. Check the forecast, carry water and sun protection, and postpone the walk if thunderstorms are forecast."
+          "If the path is closed, muddy or icy, turn back. A line of footprints up the slope does not mark a public trail. Never climb the pillars or cut across the banks."
         ]
       }
     ]
@@ -817,7 +815,7 @@
   },
   "officialManagement": {
     "title": "About Willow Creek Hoodoos (Drumheller)",
-    "text": "Willow Creek Hoodoos is a free, year-round scenic stop on the south side of the Drumheller Valley, about 10-15 minutes from town and 15-20 minutes from the Royal Tyrrell Museum. The site has a paved access road, a paid parking lot in season, an interpretive trail loop of roughly 1-2 km, and a viewing platform over the hoodoos. Plan 30-90 minutes, wear sturdy shoes, and check the weather before you set out."
+    "text": "The Town describes a 0.5 km loop around the protected formations. Follow only the designated sections open on the day. Steps and uneven surfaces can make even this short walk difficult."
   },
   "recommendations": {
     "title": "",

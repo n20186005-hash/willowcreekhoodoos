@@ -1,6 +1,7 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 export default function Intro() {
+  const locale = useLocale();
   const t = useTranslations('intro');
   const tOff = useTranslations('officialManagement');
   const messages = useMessages() as any;
@@ -28,6 +29,12 @@ export default function Intro() {
             {t('entityIntro')}
           </p>
         )}
+
+        <p className="mb-6 text-sm font-medium" style={{ color: 'var(--accent)' }}>
+          <a className="underline" href={`/${locale}/parking-and-directions`}>{locale === 'zh' ? '停车场位置与收费时段' : 'Parking location and fees'}</a>
+          {' · '}
+          <a className="underline" href={`/${locale}/hoodoos-trail-guide`}>{locale === 'zh' ? '指定步道与观景点' : 'Designated trail and viewpoints'}</a>
+        </p>
 
         {/* Geographic breadcrumb: Willow Creek Hoodoos → City → State → Country */}
         {breadcrumbItems.length > 0 && (

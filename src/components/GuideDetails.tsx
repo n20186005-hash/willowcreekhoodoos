@@ -67,6 +67,16 @@ export default function GuideDetails({
           {!townGuide && (
             <li><a href={PARKING_POLICY_URL}>{zh ? '德兰赫勒镇游客停车安排' : 'Town of Drumheller visitor parking'}</a></li>
           )}
+          {guide === 'parkingAndDirections' && (
+            <li><a href={`/${locale}/hoodoos-trail-guide`}>{zh ? '从停车场步行到观景点' : 'Walk from the lot to the lookouts'}</a></li>
+          )}
+          {guide === 'hoodoosTrailGuide' && (
+            <>
+              <li><a href={`/${locale}/parking-and-directions`}>{zh ? '停车场位置与收费' : 'Parking and directions'}</a></li>
+              <li><a href="https://traveldrumheller.com/activities/willow-creek-hoodoos/">{zh ? '当地旅游局步道指引' : 'Travel Drumheller pathway guidance'}</a></li>
+              <li><a href="https://www.drumheller.ca/public/download/files/226260#page=50">{zh ? '镇政府规划文件中的环线说明（PDF）' : 'Town development plan with loop distance (PDF)'}</a></li>
+            </>
+          )}
           {guide === 'drumhellerDayTrip' && (
             <li><a href={placeMap('Royal Tyrrell Museum of Palaeontology', '1500 North Dinosaur Trail, Drumheller')}>{zh ? '打开皇家泰瑞尔古生物博物馆地图' : 'Open Royal Tyrrell Museum on Google Maps'}</a></li>
           )}
